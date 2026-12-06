@@ -1,0 +1,4 @@
+interface:
+  display_name: "Journal Publication"
+  short_description: "Prepare journal strategy, submissions, and review responses."
+  default_prompt: "Use $journal-publication to evaluate suitable journals and prepare this manuscript for submission."
