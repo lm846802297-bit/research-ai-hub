@@ -17,3 +17,7 @@ This repository contains ten Agent Skills in the standard repository discovery d
 The ten skills cover discovery, literature review, comparison, originality assessment, theory development, proof verification, scientific computing, physical validation, academic writing, and journal publication.
 
 Use only the relevant modules for each task. Project-specific data, source code, native results, and provenance remain in their owning research repositories.
+
+## Installation
+
+See [INSTALL.md](INSTALL.md) for Windows PowerShell setup, repository-local Codex discovery, and ChatGPT desktop activation. The standalone skill directory is `.agents/skills/`; ChatGPT web and Work require a separate plugin distribution if cross-surface availability is desired.
