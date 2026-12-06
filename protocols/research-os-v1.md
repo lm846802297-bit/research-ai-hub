@@ -57,3 +57,10 @@ Store project-specific source, inputs, native outputs, plots, checksums, provena
 
 For a mathematical or physical result, use theoretical-development to formulate the claim, proof-verification to audit its logic, and scientific-computing only when computation contributes evidence. Do not treat these steps as interchangeable.
 
+
+
+- Physical consistency and interpretation: physics-validation.
+- Manuscript planning, drafting, and editorial audit: academic-writing.
+- Journal selection, submission preparation, and peer review: journal-publication.
+
+For a paper, complete the theory and evidence work before the final manuscript audit. Use journal-publication to verify current journal policies from primary sources. Submission actions, author declarations, legal terms, and fees require explicit author authorization.
