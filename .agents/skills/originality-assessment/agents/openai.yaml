@@ -1,0 +1,4 @@
+interface:
+  display_name: "Originality Assessment"
+  short_description: "Locate the contribution boundary against prior work."
+  default_prompt: "Use $originality-assessment to assess the novelty and significance of this proposed result."
