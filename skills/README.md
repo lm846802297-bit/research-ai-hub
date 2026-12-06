@@ -19,3 +19,10 @@ For multi-stage tasks, chain the relevant skills in that order. Read the complet
 - Do not report calculations, proofs, or external actions as completed unless execution evidence exists.
 - Save project-specific outputs in the relevant project repository, not in this shared workflow repository.
 - Follow the repository's AGENTS.md and RESEARCH_COMPUTE_POLICY.md.
+
+## Additional core skills
+
+4. Use theoretical-development to construct models, derivations, theorems, and physical mechanisms.
+5. Use proof-verification to audit mathematical arguments and Lean formalizations.
+6. Use scientific-computing to execute, validate, and archive reproducible calculations.
+
