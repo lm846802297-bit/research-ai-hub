@@ -6,37 +6,35 @@ These instructions are mandatory for agents and contributors.
 
 Before orchestrating or performing research computations, read [RESEARCH_COMPUTE_POLICY.md](RESEARCH_COMPUTE_POLICY.md).
 
-- Select primary compute by active mode: ordinary GPT chat uses the ChatGPT-provided Linux environment; Codex/Work may use either the user's Windows local environment or a GPT-managed cloud computer, depending on the actual execution target.
+- Select primary compute by the actual execution target: ordinary GPT chat uses ChatGPT Linux; Codex/Work may use the user's Windows local environment or an assigned GPT-managed cloud computer.
 - GitHub is the canonical versioned archive for source, inputs, run manifests, native outputs, plots, checksums, and validation evidence.
-- GitHub Actions is reserved for independent verification, regression tests, and CI. Do not route the primary calculation to Actions by default.
-- If a task requires an external research backend or specialized toolchain unavailable in the selected primary environment, designate that backend explicitly in the task/run manifest and record its provenance. Do not describe remote execution as local execution.
-- Distinguish orchestration success from actual scientific execution, numerical validation, and physical validation. A successful agent or workflow response is not itself evidence that a calculation ran or that a physical result is correct.
+- GitHub Actions is reserved for independent verification, regression tests, and CI. Do not route primary calculations to Actions by default.
+- If a task requires an external research backend or specialized toolchain, name it explicitly and record its provenance. Do not describe remote execution as local execution.
+- Distinguish orchestration success from actual scientific execution, numerical validation, and physical validation.
 - Preserve exact source revisions, input hashes, parameters, environment, outputs, and validation status for every substantive run.
 - Never expose or commit API keys, tokens, credentials, private data, or machine-specific secrets.
 
-## Research OS skill routing
+## Research OS routing
 
-For research tasks, consult `protocols/research-os-v1.md` and route to the relevant skill:
-- `skills/research-discovery/SKILL.md`
-- `skills/comparative-analysis/SKILL.md`
-- `skills/originality-assessment/SKILL.md`
+Consult [protocols/research-os-v1.md](protocols/research-os-v1.md) and select the smallest relevant skill sequence:
 
-These workflows supplement this repository's compute and provenance policy. They do not override it. Apply the skill workflow, keep project-specific scientific artifacts in their owning repositories, and use reviewed pull requests for changes.
+- Discovery: `skills/research-discovery/SKILL.md`
+- Literature review: `skills/literature-review/SKILL.md`
+- Comparative analysis: `skills/comparative-analysis/SKILL.md`
+- Originality assessment: `skills/originality-assessment/SKILL.md`
+- Theory development: `skills/theoretical-development/SKILL.md`
+- Proof verification: `skills/proof-verification/SKILL.md`
+- Scientific computing: `skills/scientific-computing/SKILL.md`
+- Physics validation: `skills/physics-validation/SKILL.md`
+- Academic writing: `skills/academic-writing/SKILL.md`
+- Journal publication: `skills/journal-publication/SKILL.md`
 
-## Expanded Research OS skill routing
+These skills supplement but do not override RESEARCH_COMPUTE_POLICY.md. Keep project-specific scientific artifacts in their owning repositories and use reviewed pull requests for changes.
 
-- Theory construction: `skills/theoretical-development/SKILL.md`
-- Mathematical proof and Lean audit: `skills/proof-verification/SKILL.md`
-- Reproducible scientific computation: `skills/scientific-computing/SKILL.md`
+## Scientific quality and scope
 
-Use the scientific-computing skill together with RESEARCH_COMPUTE_POLICY.md. The policy remains authoritative for execution environment, provenance, archival, and Actions responsibilities.
-
-
-
-## Validation, writing, and publication routing
-
-- Physical consistency and independent physical checks: `skills/physics-validation/SKILL.md`
-- Manuscript structure, drafting, claim-to-evidence audit, and defensive-writing review: `skills/academic-writing/SKILL.md`
-- Journal matching, submission package, and peer-review response: `skills/journal-publication/SKILL.md`
-
-Verify changing journal requirements against current primary sources. Preserve author approval for declarations and final submission actions.
+- Reuse reliable completed results with exact provenance; do not repeat production calculations without a concrete reason.
+- Define acceptance criteria before execution and close a stage once they pass.
+- Report computed, archived, numerically validated, and physically validated as separate statuses.
+- Do not expand a task beyond its original research objective.
+- Preserve author approval for substantive changes to scientific claims, declarations, and final submission actions.
