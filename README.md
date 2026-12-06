@@ -23,3 +23,12 @@ The first release focuses on discovery, structured comparison, and contribution-
 - [Scientific computing](skills/scientific-computing/SKILL.md)
 
 The current core set now covers discovery, comparison, originality assessment, theory development, proof verification, and reproducible computing. Validation, writing, and publication modules remain subsequent work.
+
+
+### Validation, writing, and publication skills
+
+- [Physics validation](skills/physics-validation/SKILL.md)
+- [Academic writing](skills/academic-writing/SKILL.md)
+- [Journal publication](skills/journal-publication/SKILL.md)
+
+The initial Research OS skill set now contains nine modules covering discovery, comparison, originality, theory, proof, computing, physical validation, writing, and publication.
