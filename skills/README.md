@@ -26,3 +26,8 @@ For multi-stage tasks, chain the relevant skills in that order. Read the complet
 5. Use proof-verification to audit mathematical arguments and Lean formalizations.
 6. Use scientific-computing to execute, validate, and archive reproducible calculations.
 
+
+
+7. Use physics-validation to test physical consistency and interpretation against independent checks.
+8. Use academic-writing to turn validated results into a coherent manuscript and audit claims against evidence.
+9. Use journal-publication to select journals, prepare submission packages, and respond to peer review.
