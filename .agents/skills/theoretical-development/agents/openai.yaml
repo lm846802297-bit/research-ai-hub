@@ -1,0 +1,4 @@
+interface:
+  display_name: "Theoretical Development"
+  short_description: "Construct mathematical and physical results."
+  default_prompt: "Use $theoretical-development to develop this model or derivation into a precise result."
