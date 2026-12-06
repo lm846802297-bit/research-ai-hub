@@ -4,6 +4,10 @@
 
 A reusable, evidence-led workflow for discovery, literature review, theory development, verification, computation, writing, and publication.
 
+## Skill location and activation
+
+The canonical skills are stored under `.agents/skills/<skill-name>/SKILL.md`, the repository-level discovery path used by Codex. Each skill includes `agents/openai.yaml` interface metadata for supported ChatGPT desktop surfaces. In ChatGPT desktop, invoke a skill with `@` or let it match implicitly; in Codex CLI/IDE, use `$skill-name` or `/skills`. For ChatGPT web and Work distribution, package the skills as a private plugin; that distribution step is separate from this repository installation.
+
 ## Task routing
 
 1. **Discover:** use research-discovery to define the question, scope, and acceptance criteria.
