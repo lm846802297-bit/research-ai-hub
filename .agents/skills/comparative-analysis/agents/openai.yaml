@@ -1,0 +1,4 @@
+interface:
+  display_name: "Comparative Analysis"
+  short_description: "Compare theories, papers, concepts, and mathematical structures."
+  default_prompt: "Use $comparative-analysis to compare these works and identify their precise theoretical relationship."
