@@ -1,0 +1,4 @@
+interface:
+  display_name: "Physics Validation"
+  short_description: "Check physical consistency and independent predictions."
+  default_prompt: "Use $physics-validation to validate the physical content of this result."
