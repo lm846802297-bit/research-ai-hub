@@ -13,3 +13,12 @@ Before orchestrating or performing research computations, read [RESEARCH_COMPUTE
 - Distinguish orchestration success from actual scientific execution, numerical validation, and physical validation. A successful agent or workflow response is not itself evidence that a calculation ran or that a physical result is correct.
 - Preserve exact source revisions, input hashes, parameters, environment, outputs, and validation status for every substantive run.
 - Never expose or commit API keys, tokens, credentials, private data, or machine-specific secrets.
+
+## Research OS skill routing
+
+For research tasks, consult `protocols/research-os-v1.md` and route to the relevant skill:
+- `skills/research-discovery/SKILL.md`
+- `skills/comparative-analysis/SKILL.md`
+- `skills/originality-assessment/SKILL.md`
+
+These workflows supplement this repository's compute and provenance policy. They do not override it. Apply the skill workflow, keep project-specific scientific artifacts in their owning repositories, and use reviewed pull requests for changes.
