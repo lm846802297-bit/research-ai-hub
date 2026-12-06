@@ -24,3 +24,7 @@ Use only the relevant modules for each task. Project-specific data, source code,
 ## Installation
 
 See [INSTALL.md](INSTALL.md) for Windows PowerShell setup, repository-local Codex discovery, and ChatGPT desktop activation. The standalone skill directory is `.agents/skills/`; ChatGPT web and Work require a separate plugin distribution if cross-surface availability is desired.
+
+## Theory comparison and transfer validation
+
+Research OS includes theory cards, multi-axis relation classification, relation-specific transfer authorization, and reusable comparison/transfer certificates. See the [v1.1 absorption audit](audits/research-os-v1.1-absorption-audit.md) for the source comparison and scope of the additions.
