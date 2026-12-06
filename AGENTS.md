@@ -31,3 +31,12 @@ These workflows supplement this repository's compute and provenance policy. They
 
 Use the scientific-computing skill together with RESEARCH_COMPUTE_POLICY.md. The policy remains authoritative for execution environment, provenance, archival, and Actions responsibilities.
 
+
+
+## Validation, writing, and publication routing
+
+- Physical consistency and independent physical checks: `skills/physics-validation/SKILL.md`
+- Manuscript structure, drafting, claim-to-evidence audit, and defensive-writing review: `skills/academic-writing/SKILL.md`
+- Journal matching, submission package, and peer-review response: `skills/journal-publication/SKILL.md`
+
+Verify changing journal requirements against current primary sources. Preserve author approval for declarations and final submission actions.
