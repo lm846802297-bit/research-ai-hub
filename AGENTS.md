@@ -38,3 +38,13 @@ These skills supplement but do not override RESEARCH_COMPUTE_POLICY.md. Keep pro
 - Report computed, archived, numerically validated, and physically validated as separate statuses.
 - Do not expand a task beyond its original research objective.
 - Preserve author approval for substantive changes to scientific claims, declarations, and final submission actions.
+
+## Theory comparison and transfer requirements
+
+For cross-disciplinary or theory-to-theory comparisons, use the canonical theory-card and comparison templates under `templates/`. Record relation basis, formal status, theory-level relation, direction, scope, and evidence separately; do not force a single label when multiple facets coexist. Classify differences as essential, transformable, incidental, or unresolved.
+
+A proposed theorem/model transfer must have a relation-specific authorization record. Analogy generates candidate hypotheses; it does not establish theorem transfer. Use `templates/transfer-certificate.md` and route mathematical obligations to `.agents/skills/proof-verification/SKILL.md`. Preserve source/target versions, mapping witnesses, preserved/non-preserved structure, proof obligations, counterexamples, and independent validation.
+
+When model output is part of the evidence, preserve provider/model version, prompt versions and hashes, source-corpus snapshot, raw and rejected outputs, human edits, and adjudication using `templates/ai-comparison-run.md`.
+
+Keep scientific data, plotting source, and generated presentation artifacts as separate archival layers.
