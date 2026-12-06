@@ -2,13 +2,20 @@
 
 This directory contains reusable, task-specific research workflows. Skills define procedures and deliverables; they do not replace scientific judgment, source verification, execution evidence, or project-specific instructions.
 
-## Routing
+## Skill catalog and routing
 
-1. Use research-discovery when identifying, scoping, or prioritizing a research problem.
-2. Use comparative-analysis when comparing papers, concepts, theories, mathematical structures, or models.
-3. Use originality-assessment when determining what is genuinely new relative to prior work.
-
-For multi-stage tasks, chain the relevant skills in that order. Read the complete skill file before applying it.
+| Skill | Use when |
+|---|---|
+| [research-discovery](research-discovery/SKILL.md) | Defining and prioritizing a research question |
+| [literature-review](literature-review/SKILL.md) | Searching, extracting, and synthesizing primary literature |
+| [comparative-analysis](comparative-analysis/SKILL.md) | Comparing papers, concepts, theories, mathematical structures, or models |
+| [originality-assessment](originality-assessment/SKILL.md) | Determining the contribution boundary against prior work |
+| [theoretical-development](theoretical-development/SKILL.md) | Constructing models, derivations, theorems, and physical mechanisms |
+| [proof-verification](proof-verification/SKILL.md) | Auditing mathematical arguments and Lean formalizations |
+| [scientific-computing](scientific-computing/SKILL.md) | Executing, validating, and archiving reproducible calculations |
+| [physics-validation](physics-validation/SKILL.md) | Testing physical consistency and interpretation |
+| [academic-writing](academic-writing/SKILL.md) | Drafting and auditing a scholarly manuscript |
+| [journal-publication](journal-publication/SKILL.md) | Selecting journals, preparing submissions, and responding to peer review |
 
 ## General rules
 
@@ -19,15 +26,4 @@ For multi-stage tasks, chain the relevant skills in that order. Read the complet
 - Do not report calculations, proofs, or external actions as completed unless execution evidence exists.
 - Save project-specific outputs in the relevant project repository, not in this shared workflow repository.
 - Follow the repository's AGENTS.md and RESEARCH_COMPUTE_POLICY.md.
-
-## Additional core skills
-
-4. Use theoretical-development to construct models, derivations, theorems, and physical mechanisms.
-5. Use proof-verification to audit mathematical arguments and Lean formalizations.
-6. Use scientific-computing to execute, validate, and archive reproducible calculations.
-
-
-
-7. Use physics-validation to test physical consistency and interpretation against independent checks.
-8. Use academic-writing to turn validated results into a coherent manuscript and audit claims against evidence.
-9. Use journal-publication to select journals, prepare submission packages, and respond to peer review.
+- Chain skills only when the task needs them; do not run the entire catalog for every request.
