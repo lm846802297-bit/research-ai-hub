@@ -1,6 +1,23 @@
 # research-ai-hub
-Subscription-first multi-model research orchestration hub
+
+Subscription-first multi-model research orchestration hub.
 
 ## Research execution policy
 
 Follow the mandatory [RESEARCH_COMPUTE_POLICY.md](RESEARCH_COMPUTE_POLICY.md): ordinary GPT chat uses ChatGPT Linux for primary scientific calculations; Codex/Work may use the user's Windows local environment or a GPT-managed cloud computer; GitHub is the canonical source/result archive; GitHub Actions is reserved for independent verification and CI.
+
+## Research OS
+
+This repository contains ten Agent Skills in the standard repository discovery directory [`.agents/skills/`](.agents/skills/). Codex scans this location for project skills. Each skill has a `SKILL.md` with name/description metadata and an optional `agents/openai.yaml` for ChatGPT desktop interface metadata.
+
+- [Operating protocol](protocols/research-os-v1.md)
+- [Skill catalog](skills/README.md)
+- [Repository agent instructions](AGENTS.md)
+
+The ten skills cover discovery, literature review, comparison, originality assessment, theory development, proof verification, scientific computing, physical validation, academic writing, and journal publication.
+
+Use only the relevant modules for each task. Project-specific data, source code, native results, and provenance remain in their owning research repositories.
+
+## Installation
+
+See [INSTALL.md](INSTALL.md) for Windows PowerShell setup, repository-local Codex discovery, and ChatGPT desktop activation. The standalone skill directory is `.agents/skills/`; ChatGPT web and Work require a separate plugin distribution if cross-surface availability is desired.

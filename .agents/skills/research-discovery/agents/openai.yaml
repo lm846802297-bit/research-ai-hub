@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Discovery"
+  short_description: "Turn a broad topic into testable research questions."
+  default_prompt: "Use $research-discovery to scope this research topic, compare candidate questions, and define the first decisive milestone."

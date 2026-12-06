@@ -1,0 +1,4 @@
+interface:
+  display_name: "Proof Verification"
+  short_description: "Audit mathematical proofs and Lean formalizations."
+  default_prompt: "Use $proof-verification to audit this theorem and its proof step by step."

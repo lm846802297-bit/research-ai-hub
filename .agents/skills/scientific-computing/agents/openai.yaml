@@ -1,0 +1,4 @@
+interface:
+  display_name: "Scientific Computing"
+  short_description: "Run and archive reproducible scientific calculations."
+  default_prompt: "Use $scientific-computing to plan, execute, validate, and archive this computation."

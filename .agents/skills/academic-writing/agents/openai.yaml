@@ -1,0 +1,4 @@
+interface:
+  display_name: "Academic Writing"
+  short_description: "Draft and audit evidence-grounded research manuscripts."
+  default_prompt: "Use $academic-writing to structure and revise this manuscript while preserving its scientific claims."

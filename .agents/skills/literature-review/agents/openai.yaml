@@ -1,0 +1,4 @@
+interface:
+  display_name: "Literature Review"
+  short_description: "Build a traceable review from primary sources."
+  default_prompt: "Use $literature-review to search and synthesize primary literature for this research question."
