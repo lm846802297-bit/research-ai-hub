@@ -25,7 +25,7 @@ Test whether a mathematical or computational result is physically consistent and
 5. **Limiting regimes.** Recover analytically controlled limits: weak/strong coupling, short/long time, low/high energy, zero mass, homogeneous medium, boundary limits, or asymptotic regimes.
 6. **Independent route.** Compare with an independent derivation, alternative representation, limiting analytic solution, benchmark model, or separate numerical implementation.
 7. **Numerical physical checks.** Examine stability, positivity, monotonicity where predicted, parameter dependence, uncertainty propagation, and sensitivity to approximations.
-8. **Interpretation audit.** Ensure the physical explanation follows from the result and distinguish a mechanism from a correlation, fit, or numerical pattern.
+8. **Interpretation and transfer audit.** Ensure the physical explanation follows from the result and distinguish a mechanism from a correlation, fit, or numerical pattern. When a mechanism is transferred between theories or domains, check causal-role mapping, intervention semantics, temporal ordering, boundary conditions, and domain-specific evidence. Structural resemblance alone does not establish a shared physical mechanism.
 9. **Record discrepancies.** Identify the exact equation, parameter, convention, or assumption causing any mismatch. Correct the model or claim directly.
 10. **Close.** Compare outcomes with the predeclared acceptance criteria. Reopen only when a concrete error or new evidence appears.
 

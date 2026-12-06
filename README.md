@@ -12,12 +12,19 @@ This repository contains ten Agent Skills in the standard repository discovery d
 
 - [Operating protocol](protocols/research-os-v1.md)
 - [Skill catalog](skills/README.md)
+- [Template library](templates/)
 - [Repository agent instructions](AGENTS.md)
 
 The ten skills cover discovery, literature review, comparison, originality assessment, theory development, proof verification, scientific computing, physical validation, academic writing, and journal publication.
+
+The comparison workflow includes structured theory cards, multi-axis relation classification, difference analysis, and transfer authorization. Formal theorem transfer is checked through explicit proof obligations and a transfer certificate.
 
 Use only the relevant modules for each task. Project-specific data, source code, native results, and provenance remain in their owning research repositories.
 
 ## Installation
 
 See [INSTALL.md](INSTALL.md) for Windows PowerShell setup, repository-local Codex discovery, and ChatGPT desktop activation. The standalone skill directory is `.agents/skills/`; ChatGPT web and Work require a separate plugin distribution if cross-surface availability is desired.
+
+## Theory comparison and transfer validation
+
+Research OS includes theory cards, multi-axis relation classification, relation-specific transfer authorization, and reusable comparison/transfer certificates. See the [v1.1 absorption audit](audits/research-os-v1.1-absorption-audit.md) for the source comparison and scope of the additions.
