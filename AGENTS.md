@@ -16,18 +16,18 @@ Before orchestrating or performing research computations, read [RESEARCH_COMPUTE
 
 ## Research OS routing
 
-Consult [protocols/research-os-v1.md](protocols/research-os-v1.md) and select the smallest relevant skill sequence:
+Consult [protocols/research-os-v1.md](protocols/research-os-v1.md) and select the smallest relevant skill sequence from the canonical [`.agents/skills/`](.agents/skills/) directory:
 
-- Discovery: `skills/research-discovery/SKILL.md`
-- Literature review: `skills/literature-review/SKILL.md`
-- Comparative analysis: `skills/comparative-analysis/SKILL.md`
-- Originality assessment: `skills/originality-assessment/SKILL.md`
-- Theory development: `skills/theoretical-development/SKILL.md`
-- Proof verification: `skills/proof-verification/SKILL.md`
-- Scientific computing: `skills/scientific-computing/SKILL.md`
-- Physics validation: `skills/physics-validation/SKILL.md`
-- Academic writing: `skills/academic-writing/SKILL.md`
-- Journal publication: `skills/journal-publication/SKILL.md`
+- Discovery: `.agents/skills/research-discovery/SKILL.md`
+- Literature review: `.agents/skills/literature-review/SKILL.md`
+- Comparative analysis: `.agents/skills/comparative-analysis/SKILL.md`
+- Originality assessment: `.agents/skills/originality-assessment/SKILL.md`
+- Theory development: `.agents/skills/theoretical-development/SKILL.md`
+- Proof verification: `.agents/skills/proof-verification/SKILL.md`
+- Scientific computing: `.agents/skills/scientific-computing/SKILL.md`
+- Physics validation: `.agents/skills/physics-validation/SKILL.md`
+- Academic writing: `.agents/skills/academic-writing/SKILL.md`
+- Journal publication: `.agents/skills/journal-publication/SKILL.md`
 
 These skills supplement but do not override RESEARCH_COMPUTE_POLICY.md. Keep project-specific scientific artifacts in their owning repositories and use reviewed pull requests for changes.
 
