@@ -46,3 +46,14 @@ A gate closes when its predeclared criteria pass. Reopen it only for a concrete 
 ## Research record
 
 Store project-specific source, inputs, native outputs, plots, checksums, provenance, and manuscript artifacts in the corresponding project repository. This repository stores reusable methods and templates, not canonical scientific data for every project.
+
+## Skill routing details
+
+- Mathematical/physical theory construction: theoretical-development.
+- Proof audit and Lean correspondence: proof-verification.
+- Numerical or symbolic-numeric execution: scientific-computing.
+- Literature and conceptual comparisons: comparative-analysis.
+- Contribution boundary: originality-assessment.
+
+For a mathematical or physical result, use theoretical-development to formulate the claim, proof-verification to audit its logic, and scientific-computing only when computation contributes evidence. Do not treat these steps as interchangeable.
+
