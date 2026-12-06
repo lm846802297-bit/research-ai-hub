@@ -8,7 +8,7 @@ Follow the mandatory [RESEARCH_COMPUTE_POLICY.md](RESEARCH_COMPUTE_POLICY.md): o
 
 ## Research OS
 
-This repository hosts ten reusable research skills and their shared operating protocol.
+This repository contains ten Agent Skills in the standard repository discovery directory [`.agents/skills/`](.agents/skills/). Codex scans this location for project skills. Each skill has a `SKILL.md` with name/description metadata and an optional `agents/openai.yaml` for ChatGPT desktop interface metadata.
 
 - [Operating protocol](protocols/research-os-v1.md)
 - [Skill catalog](skills/README.md)
@@ -16,4 +16,4 @@ This repository hosts ten reusable research skills and their shared operating pr
 
 The ten skills cover discovery, literature review, comparison, originality assessment, theory development, proof verification, scientific computing, physical validation, academic writing, and journal publication.
 
-The skills are task-specific procedures with explicit workflows, deliverables, and quality checks. Use only the relevant modules for each task. Project-specific data, source code, native results, and provenance remain in their owning research repositories.
+Use only the relevant modules for each task. Project-specific data, source code, native results, and provenance remain in their owning research repositories.
