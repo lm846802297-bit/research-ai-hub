@@ -1,21 +1,21 @@
 # Research OS Skills
 
-This directory contains reusable, task-specific research workflows. Skills define procedures and deliverables; they do not replace scientific judgment, source verification, execution evidence, or project-specific instructions.
+The canonical Agent Skills live in [`.agents/skills/`](../.agents/skills/). Codex discovers repository skills from this standard directory. Each skill includes a required `SKILL.md` and optional ChatGPT UI metadata at `agents/openai.yaml`.
 
 ## Skill catalog and routing
 
 | Skill | Use when |
 |---|---|
-| [research-discovery](research-discovery/SKILL.md) | Defining and prioritizing a research question |
-| [literature-review](literature-review/SKILL.md) | Searching, extracting, and synthesizing primary literature |
-| [comparative-analysis](comparative-analysis/SKILL.md) | Comparing papers, concepts, theories, mathematical structures, or models |
-| [originality-assessment](originality-assessment/SKILL.md) | Determining the contribution boundary against prior work |
-| [theoretical-development](theoretical-development/SKILL.md) | Constructing models, derivations, theorems, and physical mechanisms |
-| [proof-verification](proof-verification/SKILL.md) | Auditing mathematical arguments and Lean formalizations |
-| [scientific-computing](scientific-computing/SKILL.md) | Executing, validating, and archiving reproducible calculations |
-| [physics-validation](physics-validation/SKILL.md) | Testing physical consistency and interpretation |
-| [academic-writing](academic-writing/SKILL.md) | Drafting and auditing a scholarly manuscript |
-| [journal-publication](journal-publication/SKILL.md) | Selecting journals, preparing submissions, and responding to peer review |
+| [research-discovery](../.agents/skills/research-discovery/SKILL.md) | Defining and prioritizing a research question |
+| [literature-review](../.agents/skills/literature-review/SKILL.md) | Searching, extracting, and synthesizing primary literature |
+| [comparative-analysis](../.agents/skills/comparative-analysis/SKILL.md) | Comparing papers, concepts, theories, mathematical structures, or models |
+| [originality-assessment](../.agents/skills/originality-assessment/SKILL.md) | Determining the contribution boundary against prior work |
+| [theoretical-development](../.agents/skills/theoretical-development/SKILL.md) | Constructing models, derivations, theorems, and physical mechanisms |
+| [proof-verification](../.agents/skills/proof-verification/SKILL.md) | Auditing mathematical arguments and Lean formalizations |
+| [scientific-computing](../.agents/skills/scientific-computing/SKILL.md) | Executing, validating, and archiving reproducible calculations |
+| [physics-validation](../.agents/skills/physics-validation/SKILL.md) | Testing physical consistency and interpretation |
+| [academic-writing](../.agents/skills/academic-writing/SKILL.md) | Drafting and auditing a scholarly manuscript |
+| [journal-publication](../.agents/skills/journal-publication/SKILL.md) | Selecting journals, preparing submissions, and responding to peer review |
 
 ## General rules
 
