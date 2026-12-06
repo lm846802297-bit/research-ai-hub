@@ -12,9 +12,12 @@ This repository contains ten Agent Skills in the standard repository discovery d
 
 - [Operating protocol](protocols/research-os-v1.md)
 - [Skill catalog](skills/README.md)
+- [Template library](templates/)
 - [Repository agent instructions](AGENTS.md)
 
 The ten skills cover discovery, literature review, comparison, originality assessment, theory development, proof verification, scientific computing, physical validation, academic writing, and journal publication.
+
+The comparison workflow includes structured theory cards, multi-axis relation classification, difference analysis, and transfer authorization. Formal theorem transfer is checked through explicit proof obligations and a transfer certificate.
 
 Use only the relevant modules for each task. Project-specific data, source code, native results, and provenance remain in their owning research repositories.
 
