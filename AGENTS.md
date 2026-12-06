@@ -22,3 +22,12 @@ For research tasks, consult `protocols/research-os-v1.md` and route to the relev
 - `skills/originality-assessment/SKILL.md`
 
 These workflows supplement this repository's compute and provenance policy. They do not override it. Apply the skill workflow, keep project-specific scientific artifacts in their owning repositories, and use reviewed pull requests for changes.
+
+## Expanded Research OS skill routing
+
+- Theory construction: `skills/theoretical-development/SKILL.md`
+- Mathematical proof and Lean audit: `skills/proof-verification/SKILL.md`
+- Reproducible scientific computation: `skills/scientific-computing/SKILL.md`
+
+Use the scientific-computing skill together with RESEARCH_COMPUTE_POLICY.md. The policy remains authoritative for execution environment, provenance, archival, and Actions responsibilities.
+
