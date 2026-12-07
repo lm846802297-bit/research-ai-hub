@@ -1,0 +1,8 @@
+{
+  "diffusion_speed_density": 1.0,
+  "left_robin_a": 1.0,
+  "right_robin_b": 2.0,
+  "release_position_y": 0.37,
+  "eigenmodes": 200,
+  "zero_threshold": 1e-9
+}
