@@ -164,3 +164,32 @@ The exact finite-product input, script, matrices, and outputs are archived separ
 ## 7. Consequence
 
 The order-two log-concavity result remains established. The exact elementary-factor counterexample proves that TP\(_3\) does not follow factor by factor. The full-product calculation now suggests that TP\(_3\) may fail even after the complete convolution, but a rigorous tail enclosure is the next acceptance criterion before treating that conclusion as proved.
+
+## 8. Closed homogeneous transform for the complete smoothing CDF
+
+For \(m=1\), the source fundamental solutions are elementary. With \(k=\sqrt p\),
+
+\[
+G(p)=
+\frac{\cosh(kL)\cosh(kd)}
+{(a+b)\cosh k+(k+ab/k)\sinh k},
+\qquad
+G(0)=\frac1{a+b+ab}.
+\]
+
+Hence the normalized smoothing CDF has Laplace transform
+
+\[
+\widehat F_{\rm norm}(p)
+=
+\frac{G(p)}{G(0)p}
+=
+\frac{(a+b+ab)\cosh(\sqrt p\,L)\cosh(\sqrt p\,d)}
+{p[(a+b)\cosh\sqrt p+(\sqrt p+ab/\sqrt p)\sinh\sqrt p]}.
+\]
+
+This gives a direct route to a rigorous spectral-residue evaluation: the poles are the full Robin eigenvalues \(-\lambda_n\), and the residue tail is exponentially damped at the positive time differences used in the negative-minor test.
+
+For \(a=1,b=2,L=0.5,d=0.1\), numerical inverse Laplace transforms of finite products with \(M=160,240,320\) gave a stable negative 3-by-3 minor, approximately \(-1.53\times10^{-7}\). A separate 500-zero residue-product evaluation of the same nine CDF values gave determinant \(-1.530644179458868\times10^{-7}\) when the first 30 spectral residues were retained.
+
+The matching values and determinants strongly indicate that the complete homogeneous smoothing CDF is not TP\(_3\). The remaining proof obligation is a rigorous enclosure of the inverse-Laplace/spectral-residue tail tight enough to preserve the negative determinant.
