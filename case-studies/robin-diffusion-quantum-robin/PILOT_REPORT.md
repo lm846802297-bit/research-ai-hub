@@ -60,7 +60,11 @@ Thus the operator spectral problem is exactly related up to positive scaling. Th
 E_n=\frac{\hbar^2}{2M_qD}\gamma_n.
 \]
 
-The diffusion semigroup (e^{-DtL_{a,b}}) equals the imaginary-time quantum semigroup (e^{-\tau H_{a,b}/\hbar}) under (	au=2M_qDt/\hbar).
+After applying the unitary identification \(U\), the diffusion and imaginary-time quantum semigroups coincide:
+\[
+Ue^{-DtL_{a,b}}U^{-1}=e^{-\tau H_{a,b}/\hbar},
+\qquad \tau=\frac{2M_qD}{\hbar}t.
+\]
 
 ## 4. Transfer decision
 
