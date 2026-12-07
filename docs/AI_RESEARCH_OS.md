@@ -15,14 +15,16 @@ The installed `high-energy-theory-research` skill remains the specialist workflo
 
 ## Research comparison protocol
 
-For comparing papers, theories, models, or theorems, use six steps:
+For comparing papers, theories, models, or theorems, use eight steps:
 
-1. Concept decomposition: extract exact definitions and claims.
-2. Common structure: identify genuinely shared assumptions, objects, methods, or targets.
-3. Difference localization: locate mathematical, physical, logical, and evidential differences.
-4. Relation classification: determine inclusion, extension, equivalence, competition, or complementarity.
-5. Originality assessment: identify what each work contributes beyond prior work.
-6. Primary-source verification: inspect original papers, equations, proofs, data, and versions.
+1. **Concept decomposition:** extract exact objects, definitions, claims, and assumptions.
+2. **Unified comparison coordinates:** establish the same comparison axes for each source, including objects, definitions, assumptions, relations, methods, results/observables, interpretation, and evidence.
+3. **Common-structure identification:** identify genuinely shared mathematical, logical, mechanistic, or inferential structures.
+4. **Key-difference localization:** identify where definitions, domains, assumptions, boundary conditions, mechanisms, proofs, observables, or evidence diverge.
+5. **Theory-relation determination:** classify inclusion, generalization, specialization, equivalence, reduction, competition, complementarity, or non-correspondence, with an explicit criterion.
+6. **Originality assessment:** determine the exact contribution of each source relative to the closest prior work.
+7. **New-question generation:** use the structural differences and unresolved mappings to formulate a small set of concrete, testable research questions or candidate propositions.
+8. **Primary-source and result verification:** return to original papers, equations, proofs, code, calculations, and data to verify the comparison and any proposed transfer.
 
 ## Project workflow
 
