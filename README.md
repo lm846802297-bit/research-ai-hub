@@ -30,3 +30,7 @@ See [INSTALL.md](INSTALL.md) for Windows PowerShell setup, repository-local Code
 ## Theory comparison and transfer validation
 
 Research OS includes theory cards, multi-axis relation classification, relation-specific transfer authorization, and reusable comparison/transfer certificates. See the [v1.1 absorption audit](audits/research-os-v1.1-absorption-audit.md) for the source comparison and scope of the additions.
+
+## Worked case studies
+
+See [case studies](case-studies/README.md) for source-grounded applications of the theory-comparison and transfer-validation workflow.
