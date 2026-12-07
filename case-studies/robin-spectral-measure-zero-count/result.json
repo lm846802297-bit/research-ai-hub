@@ -1,0 +1,18 @@
+{
+  "model": "homogeneous natural-scale Robin diffusion, m(x)=1",
+  "a": 1.0,
+  "b": 2.0,
+  "y": 0.37,
+  "eigenmodes": 200,
+  "sign_changes_in_computed_nonzero_beta_coefficients": 125,
+  "nonzero_coefficients": 200,
+  "first_30_signs": "--+--++-++-++--+--+--++-++-++-",
+  "last_30_signs": "++-++-++--+--+--++-++-++--+--+",
+  "max_abs_k_minus_npi_last_50": 0.0063239250695801275,
+  "threshold": 1e-9,
+  "python": "3.13.5",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "interpretation": "finite numerical witness of oscillatory coefficient signs; not a proof of infinite sign variation"
+}
