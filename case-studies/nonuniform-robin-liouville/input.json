@@ -1,0 +1,10 @@
+{
+  "epsilon": 0.15,
+  "a": 1.2,
+  "b": 2.1,
+  "profile": "m(x)=1+epsilon*cos(2*pi*x)",
+  "domain": [0.0, 1.0],
+  "test_function": "f(x)=1+a*x+(b-2*a)*x^2+(a-b)*x^3",
+  "potential_monotonicity_grid_points": 10001,
+  "operator_residual_grid_points": 1001
+}
