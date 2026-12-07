@@ -157,7 +157,7 @@ The finite-product determinants were:
 | \(M=240\) | \(-1.5269178969\times10^{-7}\) |
 | \(M=320\) | \(-1.5287098435\times10^{-7}\) |
 
-The negative sign is stable across these truncations and the values approach one another. This is strong numerical evidence that the complete homogeneous smoothing CDF may fail TP\(_3\) as well. The infinite-product limit has not yet been enclosed rigorously; the current result is therefore an exploratory finite-product finding, not a certified TP\(_3\) counterexample for \(F\).
+The negative sign is stable across these truncations and the values approach one another. This was the initial exploratory evidence. Section 10 now gives a direct interval certificate for the complete infinite-product smoothing CDF.
 
 The exact finite-product input, script, matrices, and outputs are archived separately in \`fullF-input.json\`, \`explore_fullF_tp3.py\`, and \`fullF-result.json\`.
 
@@ -192,7 +192,7 @@ This gives a direct route to a rigorous spectral-residue evaluation: the poles a
 
 For \(a=1,b=2,L=0.5,d=0.1\), numerical inverse Laplace transforms of finite products with \(M=160,240,320\) gave a stable negative 3-by-3 minor, approximately \(-1.53\times10^{-7}\). A separate 500-zero residue-product evaluation of the same nine CDF values gave determinant \(-1.530644179458868\times10^{-7}\) when the first 30 spectral residues were retained.
 
-The matching values and determinants strongly indicate that the complete homogeneous smoothing CDF is not TP\(_3\). The remaining proof obligation is a rigorous enclosure of the inverse-Laplace/spectral-residue tail tight enough to preserve the negative determinant.
+The matching values and determinants motivated the direct interval certification in Section 10. That certification now encloses the complete spectral-residue tail and proves the negative determinant.
 
 ## 9. Primary theoretical reference
 
