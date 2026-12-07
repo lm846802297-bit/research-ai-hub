@@ -124,7 +124,7 @@ This certifies that the complete homogeneous smoothing CDF is not TP3 for \(a=1,
 - Input: \`interval-input.json\`
 - Input SHA-256: \`4dfd2be46d40cf271383731351fb8b506872d952bf3008de715a134b3fbbc286\`
 - Script: \`certify_fullF_tp3.py\`
-- Script SHA-256: \`d67d15dcb113ec52f961a2ea4c60264e951573521571d02271d1864dae6580507\`
+- Script SHA-256: \`02b46e95119e7e9e7326eed789c89bf85e42f3b752b7b774aa16de9dbd2cca1f\`
 - Native output: \`interval-result.json\`
 - Output SHA-256: \`3ea52053ce4539cbbcc977726d058608009cfce18bb2f28e0bae619395aa5301\`
 - Environment: Python 3.13.5, Linux x86_64, mpmath interval precision 80 digits, working precision 100 digits.
