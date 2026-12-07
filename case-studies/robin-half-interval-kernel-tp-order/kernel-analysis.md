@@ -199,3 +199,111 @@ The matching values and determinants strongly indicate that the complete homogen
 The order-two and higher-order variation-diminishing framework is classical. See Samuel Karlin, “Total Positivity, Absorption Probabilities and Applications,” *Transactions of the American Mathematical Society* 111 (1964), 33–107, DOI: 10.1090/S0002-9947-1964-0168010-2. In particular, the paper develops TP/ETP kernels, variation-diminishing transformations, and first-passage properties of continuous Markov processes.
 
 The present TP3 tests are model-specific checks of the Robin smoothing CDF. The exact elementary-factor counterexample is independent of any claim about the full infinite-product kernel.
+
+## 10. Certified TP3 failure for the complete homogeneous smoothing CDF
+
+The exploratory product and residue calculations can be upgraded to an interval certificate by using the closed homogeneous transform directly.
+
+For \(a=1\), \(b=2\), \(L=1/2\), and \(d=1/10\), the normalized CDF has Laplace transform
+
+\[
+\widehat F_{\rm norm}(p)=
+\frac{5\cosh(\sqrt p/2)\cosh(\sqrt p/10)}
+{p[3\cosh\sqrt p+(\sqrt p+2/\sqrt p)\sinh\sqrt p]}.
+\]
+
+Let
+
+\[
+W(\kappa)=3\cos\kappa+
+\left(\frac2\kappa-\kappa\right)\sin\kappa.
+\]
+
+Its positive roots \(\kappa_n\) are the full Robin wave numbers, with \(\lambda_n=\kappa_n^2\). The residue expansion is
+
+\[
+F_{\rm norm}(t)=1-\sum_{n\ge1}d_ne^{-\kappa_n^2t},
+\qquad
+d_n=-\frac{10\cos(\kappa_n/2)\cos(\kappa_n/10)}
+{\kappa_n W'(\kappa_n)}.
+\]
+
+The residue expansion follows by deforming the inverse-Laplace contour across the simple Robin poles; the explicit transform decays in the right half-plane because \(L+d<1\).
+
+### Analytic tail bound
+
+The root equation gives
+
+\[
+\tan\kappa_n=\frac{3\kappa_n}{\kappa_n^2-2}.
+\]
+
+For \(n\ge3\), \(\kappa_n\ge2\pi\), so
+
+\[
+\tan\kappa_n\le
+\frac{6\pi}{4\pi^2-2}<0.504,
+\qquad
+|\cos\kappa_n|>
+\frac1{\sqrt{1+0.504^2}}.
+\]
+
+At a root,
+
+\[
+|W'(\kappa_n)|
+=
+|\cos\kappa_n|
+\left[
+\frac{3\kappa_n(4+2/\kappa_n^2)}{\kappa_n^2-2}
++\frac{\kappa_n^2-2}{\kappa_n}
+\right]
+>\frac{\kappa_n}{2}.
+\]
+
+Therefore
+
+\[
+|d_n|\le\frac{20}{\kappa_n^2}
+\le\frac{20}{(n-1)^2\pi^2},
+\qquad n\ge3.
+\]
+
+For the smallest positive matrix argument \(t_{\min}=0.57554737\), the omitted modes \(n\ge31\) obey
+
+\[
+\sum_{n\ge31}|d_n|e^{-\kappa_n^2t_{\min}}
+\le
+\frac{20}{900\pi^2}
+\frac{e^{-900\pi^2t_{\min}}}
+{1-e^{-61\pi^2t_{\min}}}
+<1.184\times10^{-2223}.
+\]
+
+### Interval result
+
+The first 30 roots were enclosed in brackets of width \(2\times10^{-60}\), with endpoint signs checked by 80-digit outward-rounded interval arithmetic. The nine CDF matrix entries were enclosed using the residue formula and the analytic tail bound.
+
+For
+
+\[
+t=(2.79046882,4.10200854,4.90647683),
+\qquad
+u=(0.81803785,1.93449879,2.21492145),
+\]
+
+the determinant satisfies
+
+\[
+\boxed{
+\det[F_{\rm norm}(t_i-u_j)]_{i,j=1}^3
+\in
+[-1.534080650447504\times10^{-7},
+ -1.534080650447503\times10^{-7}]
+<0.
+}
+\]
+
+Thus the complete homogeneous Robin smoothing CDF is not TP\(_3\) for this parameter set. The source's log-concavity result gives TP\(_2\) in the same regime. Therefore its translation kernel has exact total-positivity order two here.
+
+This is a certified obstruction to using TP\(_3\) of the smoothing kernel as a general two-sign-change / multiple-crossing mechanism for the Robin problem. The one-crossing theorem remains valid because its signed input has the one-sign-change structure required at TP\(_2\).
