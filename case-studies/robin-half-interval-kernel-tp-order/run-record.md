@@ -33,3 +33,19 @@ M=
 ## Interpretation
 
 The complete \(F\) is a convolutional combination of multiple factors and a reflected first-passage component. The factor-level TP3 failure means that higher-order total positivity of \(F\) must be proved from its full structure; it does not follow factor by factor.
+
+
+## Exact provenance
+
+- Input: \`input.json\`
+- Input SHA-256: \`0f34dc548d5f45cfb513b9c03677c68602f19fc1202cd4bfcaa44e03a8d5adbf\`
+- Script: \`check_tp3.py\`
+- Script SHA-256: \`f343c0d2905c21db1ba61f94f77afd98c93baf590e588c74c99fc25418f45017\`
+- Native output: \`result.json\`
+- Output SHA-256: \`da7c3a9f7cac66695d97b18de818714eca86b18eb2f9a2c4e2f6ef3e0f6a87d0\`
+- Command: \`python check_tp3.py\`
+- OS: Linux x86_64, glibc 2.41.
+- Python: 3.13.5.
+- NumPy: 2.3.5.
+- CPU: 5 visible logical CPUs.
+- GPU: not used.
