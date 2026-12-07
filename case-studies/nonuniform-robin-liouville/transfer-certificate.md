@@ -90,6 +90,25 @@ For \(a=M,b=2M\), this gives
 \(M_{\rm eff}=M/\sqrt{1+\epsilon}\) and
 \(\widetilde s_0=\widetilde S(\ell_h)\widetilde C(\ell_h)\).
 
+
+The transformed threshold also admits a boundary-impedance form. At the first DN eigenvalue, define
+
+\[
+\mathcal Z_N(\gamma)=
+\frac{\widetilde C(\ell_h,\gamma)}
+{\widetilde C'(\ell_h,\gamma)}.
+\]
+
+The Wronskian identity and \(\widetilde S'(\ell_h,\gamma)=0\) imply
+\(\mathcal Z_N=-\widetilde S(\ell_h)\widetilde C(\ell_h)\). Thus
+
+\[
+\frac1{a_{\rm eff}}+\frac1{b_{\rm eff}}
+<-2\mathcal Z_N(\gamma).
+\]
+
+This is an equivalent boundary-response representation of the source modal criterion.
+
 ## E. Explicitly rejected transfer
 
 The diffusion wall-capture probabilities and their crossing count are not identified with real-time quantum probabilities. The self-adjoint real-Robin quantum Hamiltonian has zero endpoint probability current. The exact correspondence is at the operator, spectral, resolvent, and heat-semigroup level; boundary capture functionals require their own transformed definitions.
