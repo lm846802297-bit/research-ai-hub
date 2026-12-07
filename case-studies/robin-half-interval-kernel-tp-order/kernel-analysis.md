@@ -127,3 +127,40 @@ The next proof task is to analyze the complete \(F\), not just its factors:
 4. determine the maximal TP order that holds under the source's contrast and symmetry assumptions.
 
 A TP\(_3\) result would provide a rigorous route to controlling two-sign-change inputs \(dB\). A failure result would identify the exact order-two boundary of the current log-concavity method.
+
+## 6. Exploratory test of the complete homogeneous smoothing CDF
+
+The source's product representation allows a more direct test of the complete smoothing CDF in the homogeneous case. For \(m=1\), \(a=1\), \(b=2\), half-length \(L=1/2\), and cut distance \(d=0.1\), the numerator zeros \(\nu_n\) are obtained by merging the half-interval ND spectrum and the zeros of \(C_d\); the denominator poles \(\lambda_n\) are the full Robin eigenvalues. The source ordering \(\nu_n\ge\lambda_n\) holds for this parameter set.
+
+For a truncation at \(M\) factors, define
+
+\[
+\widehat G_M(p)=
+\prod_{n=1}^{M}\frac{1+p/\nu_n}{1+p/\lambda_n},
+\qquad
+F_M(t)=\mathcal L^{-1}\!\left[\frac{\widehat G_M(p)}p\right](t).
+\]
+
+A fixed ordered 3-by-3 minor was evaluated at
+
+\[
+t=(2.79046882,4.10200854,4.90647683),
+\qquad
+u=(0.81803785,1.93449879,2.21492145).
+\]
+
+The finite-product determinants were:
+
+| Product truncation | Determinant |
+|---:|---:|
+| \(M=160\) | \(-1.5233317762\times10^{-7}\) |
+| \(M=240\) | \(-1.5269178969\times10^{-7}\) |
+| \(M=320\) | \(-1.5287098435\times10^{-7}\) |
+
+The negative sign is stable across these truncations and the values approach one another. This is strong numerical evidence that the complete homogeneous smoothing CDF may fail TP\(_3\) as well. The infinite-product limit has not yet been enclosed rigorously; the current result is therefore an exploratory finite-product finding, not a certified TP\(_3\) counterexample for \(F\).
+
+The exact finite-product input, script, matrices, and outputs are archived separately in \`fullF-input.json\`, \`explore_fullF_tp3.py\`, and \`fullF-result.json\`.
+
+## 7. Consequence
+
+The order-two log-concavity result remains established. The exact elementary-factor counterexample proves that TP\(_3\) does not follow factor by factor. The full-product calculation now suggests that TP\(_3\) may fail even after the complete convolution, but a rigorous tail enclosure is the next acceptance criterion before treating that conclusion as proved.
