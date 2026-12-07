@@ -193,3 +193,9 @@ This gives a direct route to a rigorous spectral-residue evaluation: the poles a
 For \(a=1,b=2,L=0.5,d=0.1\), numerical inverse Laplace transforms of finite products with \(M=160,240,320\) gave a stable negative 3-by-3 minor, approximately \(-1.53\times10^{-7}\). A separate 500-zero residue-product evaluation of the same nine CDF values gave determinant \(-1.530644179458868\times10^{-7}\) when the first 30 spectral residues were retained.
 
 The matching values and determinants strongly indicate that the complete homogeneous smoothing CDF is not TP\(_3\). The remaining proof obligation is a rigorous enclosure of the inverse-Laplace/spectral-residue tail tight enough to preserve the negative determinant.
+
+## 9. Primary theoretical reference
+
+The order-two and higher-order variation-diminishing framework is classical. See Samuel Karlin, “Total Positivity, Absorption Probabilities and Applications,” *Transactions of the American Mathematical Society* 111 (1964), 33–107, DOI: 10.1090/S0002-9947-1964-0168010-2. In particular, the paper develops TP/ETP kernels, variation-diminishing transformations, and first-passage properties of continuous Markov processes.
+
+The present TP3 tests are model-specific checks of the Robin smoothing CDF. The exact elementary-factor counterexample is independent of any claim about the full infinite-product kernel.
