@@ -20,14 +20,18 @@ Extract the research question, field, key terms, aliases, neighboring concepts, 
 - Cite claims derived from sources. Do not invent bibliographic metadata or treat a citation as proof that the cited source supports the claim.
 - Distinguish "not located in the searched sources" from "does not exist in the literature".
 
-## 3. Compare with the six-step method
+## 3. Compare with the eight-step method
 
-1. Concept decomposition: define the objects and propositions precisely.
-2. Common structure: identify shared assumptions, mathematical objects, methods, or explanatory targets.
-3. Difference localization: compare assumptions, definitions, proof methods, physical mechanisms, observables, evidence, and domains.
-4. Relation classification: classify the relation as inclusion, extension, equivalence, competition, or complementarity. Explain the criterion for the classification.
-5. Originality assessment: identify the exact new theorem, mechanism, prediction, method, dataset, interpretation, or application.
-6. Primary-source verification: check the original text, equations, proofs, data, and publication versions.
+1. **Concept decomposition:** define the objects, terms, propositions, and assumptions in each source.
+2. **Unified comparison coordinates:** place each theory in the same explicit comparison schema: objects, definitions, assumptions, relations, methods, results/observables, interpretation, and evidence.
+3. **Common-structure identification:** identify genuinely shared mathematical objects, relations, mechanisms, or inferential structures.
+4. **Key-difference localization:** compare domains, definitions, assumptions, quantifiers, boundary conditions, proof methods, mechanisms, observables, and evidential bases.
+5. **Theory-relation determination:** classify inclusion, generalization, specialization, equivalence, reduction, competition, complementarity, or non-correspondence; state the criterion.
+6. **Originality assessment:** identify the exact contribution beyond the closest prior work and distinguish a new application from a new result.
+7. **New-question generation:** derive a small set of concrete research questions or candidate propositions from unresolved structural differences.
+8. **Primary-source and result verification:** check the original text, equations, proofs, code, calculations, data, and publication versions.
+
+Do not confuse shared vocabulary with shared concepts, shared methods with shared results, or a new application with a new theorem.
 
 Do not confuse shared vocabulary with shared concepts, shared methods with shared results, or a new application with a new theorem.
 
