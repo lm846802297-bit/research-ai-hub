@@ -1,0 +1,46 @@
+{
+  "project": "",
+  "repository": "",
+  "branch": "",
+  "source_commit": "",
+  "source_files": [],
+  "inputs": [
+    {
+      "path_or_uri": "",
+      "version": "",
+      "size_bytes": null,
+      "sha256": ""
+    }
+  ],
+  "execution": {
+    "mode": "",
+    "date_utc": "",
+    "os": "",
+    "hardware": {
+      "cpu": "",
+      "gpu": "",
+      "ram": "",
+      "storage": ""
+    },
+    "runtime": "",
+    "dependencies": {},
+    "command": ""
+  },
+  "parameters": {},
+  "outputs": [
+    {
+      "path": "",
+      "format": "",
+      "records_or_dimensions": "",
+      "units": "",
+      "sha256": ""
+    }
+  ],
+  "validation": {
+    "convergence": [],
+    "uncertainty": [],
+    "independent_physical_checks": [],
+    "status": ""
+  },
+  "notes": []
+}
