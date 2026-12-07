@@ -25,10 +25,10 @@ No numerical computation is required for this analytic mapping. No novelty or pe
 ### Source theory A
 
 - User's archived Robin diffusion manuscript.
-- Authoritative PDF SHA-256: `52b4865f78bee6a366690dfb787534c1a540d5e091120a84b8ed4d378f976f58`.
-- Working TeX SHA-256: `5dd557ebc9e16af0aed12c4fac291adf5a03b0a90e8df73a91b744771b4aa7c9`.
-- Repository: `lm846802297-bit/robin-capture-jsp` (private).
-- Source repository snapshot inspected: commit `747e54eb182abdc384bd535901b1e2e8545db702`.
+- Authoritative PDF SHA-256: \`52b4865f78bee6a366690dfb787534c1a540d5e091120a84b8ed4d378f976f58\`.
+- Working TeX SHA-256: \`5dd557ebc9e16af0aed12c4fac291adf5a03b0a90e8df73a91b744771b4aa7c9\`.
+- Repository: \`lm846802297-bit/robin-capture-jsp\` (private).
+- Source repository snapshot inspected: commit \`747e54eb182abdc384bd535901b1e2e8545db702\`.
 
 ### Target theory B
 
@@ -37,18 +37,18 @@ No numerical computation is required for this analytic mapping. No novelty or pe
 
 ### Method package
 
-- Earlier AICR source package: `ai-assisted-comparative-research-v0.2.1.zip`.
-- SHA-256: `f3bde3a64cd85b2058f172e8e131b4ec50e779e74f6fd56460df46fd80015a55`.
-- Research OS v1.1.0 pilot prompt SHA-256: `aacf616786c99f67d4726c5b5a401213f70e7cdf8945f0d011165dfcd36f055c`.
+- Earlier AICR source package: \`ai-assisted-comparative-research-v0.2.1.zip\`.
+- SHA-256: \`f3bde3a64cd85b2058f172e8e131b4ec50e779e74f6fd56460df46fd80015a55\`.
+- Research OS v1.1.0 pilot prompt SHA-256: \`aacf616786c99f67d4726c5b5a401213f70e7cdf8945f0d011165dfcd36f055c\`.
 - Model: ChatGPT GPT-6.2.
 - Inference parameters: not exposed by the ChatGPT interface.
 - Execution: source reading and analytic derivation; no numerical code was run.
 
 ## 3. Main comparison result
 
-For constant diffusivity (D>0), the diffusion positive operator is (K_D=D L_{a,b}), where (L_{a,b}=-partial_x^2) has the real Robin domain. The quantum Hamiltonian is (H_{a,b}=(hbar^2/2M_q)L_{a,b}).
+For constant diffusivity $D>0$, the diffusion positive operator is $K_D=D L_{a,b}$, where $L_{a,b}=-\partial_x^2$ has the real Robin domain. The quantum Hamiltonian is $H_{a,b}=(\hbar^2/2M_q)L_{a,b}$.
 
-The unitary map from (L^2(D^{-1}dx)) to (L^2(dx)) is (Uf=D^{-1/2}f). It gives
+The unitary map from $L^2(D^{-1}dx)$ to $L^2(dx)$ is $Uf=D^{-1/2}f$. It gives
 
 \[
 H_{a,b}=\frac{\hbar^2}{2M_qD}UK_DU^{-1}.
@@ -60,7 +60,8 @@ Thus the operator spectral problem is exactly related up to positive scaling. Th
 E_n=\frac{\hbar^2}{2M_qD}\gamma_n.
 \]
 
-After applying the unitary identification \(U\), the diffusion and imaginary-time quantum semigroups coincide:
+After applying the unitary identification $U$, the diffusion and imaginary-time quantum semigroups coincide:
+
 \[
 Ue^{-DtL_{a,b}}U^{-1}=e^{-\tau H_{a,b}/\hbar},
 \qquad \tau=\frac{2M_qD}{\hbar}t.
@@ -75,15 +76,19 @@ Ue^{-DtL_{a,b}}U^{-1}=e^{-\tau H_{a,b}/\hbar},
 ## 5. Negative-control result
 
 The source manuscript explicitly distinguishes:
+
 \[
 \mathcal A_{NS}=D(x)\partial_x^2
 \]
+
 from
+
 \[
 \mathcal A_{Fick}=\partial_x(D(x)\partial_x)
 =D(x)\partial_x^2+D'(x)\partial_x.
 \]
-For nonconstant (D), the extra first-order term prevents identification of the two generators. The workflow correctly rejects an unrestricted transfer of splitting-probability results between these models.
+
+For nonconstant $D$, the extra first-order term prevents identification of the two generators. The workflow correctly rejects an unrestricted transfer of splitting-probability results between these models.
 
 ## 6. Skill-level outcome
 
