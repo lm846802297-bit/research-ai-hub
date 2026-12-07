@@ -17,6 +17,8 @@ This repository contains ten Agent Skills in the standard repository discovery d
 
 The ten skills cover discovery, literature review, comparison, originality assessment, theory development, proof verification, scientific computing, physical validation, academic writing, and journal publication.
 
+For ChatGPT web/Work, the private AI Research OS plugin source is maintained under `skills/`; see the [plugin skill catalog](skills/README.md) and [AI Research OS operating protocol](docs/AI_RESEARCH_OS.md). This is a separate cross-surface distribution and does not replace the canonical `.agents/skills/` directory.
+
 The comparison workflow includes structured theory cards, multi-axis relation classification, difference analysis, and transfer authorization. Formal theorem transfer is checked through explicit proof obligations and a transfer certificate.
 
 Use only the relevant modules for each task. Project-specific data, source code, native results, and provenance remain in their owning research repositories.
