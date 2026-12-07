@@ -9,6 +9,11 @@
 - Execution: ChatGPT Linux container.
 - Date: 2026-12-08.
 
+## Prompt provenance
+
+- Exact prompt file: `pilot-prompt.md`.
+- Prompt SHA-256: `9392d670db0574ba177abb43ae9862be853e00904b39a44fe8268e1e46569dfe`.
+
 ## Exact inputs
 
 - Input file: \`input.json\`
