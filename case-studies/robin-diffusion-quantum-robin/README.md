@@ -7,6 +7,7 @@ A Research OS v1.1.0 pilot comparing the homogeneous Robin diffusion operator wi
 - `theory-card-diffusion.md` — source theory.
 - `theory-card-quantum.md` — target theory.
 - `comparison-and-mapping.md` — multi-axis comparison and explicit mapping.
+- `relationship-map.md` — typed relation graph with authorized and rejected edges.
 - `transfer-certificate.md` — authorized and rejected transfers.
 - `PILOT_REPORT.md` — acceptance, provenance, and results.
 
