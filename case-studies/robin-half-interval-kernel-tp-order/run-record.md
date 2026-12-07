@@ -49,3 +49,28 @@ The complete \(F\) is a convolutional combination of multiple factors and a refl
 - NumPy: 2.3.5.
 - CPU: 5 visible logical CPUs.
 - GPU: not used.
+
+
+## Exploratory full-CDF product test
+
+The source product representation was also tested for the complete homogeneous smoothing CDF with \(a=1\), \(b=2\), \(L=0.5\), and \(d=0.1\). The numerator zeros are the merged half-interval ND and \(C_d\) zero sequences; the denominator poles are the full Robin eigenvalues. For each truncation \(M\), the CDF was evaluated by numerical inverse Laplace transform of
+
+\[
+\widehat G_M(p)/p
+=
+\frac1p\prod_{n=1}^{M}\frac{1+p/\nu_n}{1+p/\lambda_n}.
+\]
+
+The same ordered \(3\times3\) minor was evaluated for \(M=160,240,320\). The determinants were \(-1.5233317762\times10^{-7}\), \(-1.5269178969\times10^{-7}\), and \(-1.5287098435\times10^{-7}\), respectively.
+
+This is finite-product numerical evidence only. A rigorous tail enclosure is still required to establish the sign of the determinant for the infinite-product CDF.
+
+### Full-CDF exploration files
+
+- Input: \`fullF-input.json\`
+- Input SHA-256: \`5da3dcc1c844e91b0ab86bca303189118e35f0fdb12be3b5fa162dfb5433f0c5\`
+- Script: \`explore_fullF_tp3.py\`
+- Script SHA-256: \`64abca1f657301ee5c93b7fb26c557a7fea4a2ad302e35d8b14de9d5fe6120ca\`
+- Native output: \`fullF-result.json\`
+- Output SHA-256: \`f35d6b922e38d1f6492e9fbee7e5069b16a93b2e86a6f46f9d8e2549e33340ea\`
+- Runtime: Python 3.13.5, NumPy 2.3.5, SciPy 1.17.0, mpmath 1.3.0.
