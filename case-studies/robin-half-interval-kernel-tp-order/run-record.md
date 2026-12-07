@@ -70,7 +70,7 @@ This is finite-product numerical evidence only. A rigorous tail enclosure is sti
 - Input: \`fullF-input.json\`
 - Input SHA-256: \`5da3dcc1c844e91b0ab86bca303189118e35f0fdb12be3b5fa162dfb5433f0c5\`
 - Script: \`explore_fullF_tp3.py\`
-- Script SHA-256: \`64abca1f657301ee5c93b7fb26c557a7fea4a2ad302e35d8b14de9d5fe6120ca\`
+- Script SHA-256: \`8442939e2ef1067f0f0545646088cca72e33a28ed8b57385a9d53d6429f83b43\`
 - Native output: \`fullF-result.json\`
 - Output SHA-256: \`f35d6b922e38d1f6492e9fbee7e5069b16a93b2e86a6f46f9d8e2549e33340ea\`
 - Runtime: Python 3.13.5, NumPy 2.3.5, SciPy 1.17.0, mpmath 1.3.0.
@@ -100,7 +100,7 @@ This agrees in sign and scale with the finite-product inverse-Laplace exploratio
 - Input: \`residue-input.json\`
 - Input SHA-256: \`224a3b6712d8d8f4a335d31d3a33b05d68581d3ffa5c702f7178486aaef76e74\`
 - Script: \`residue_tp3.py\`
-- Script SHA-256: \`505a468851dbe7a7fbb90d7d18147f5cf37c1f73b01beaf1448b71495daf1362\`
+- Script SHA-256: \`69fddf64c4d068174476bf00f68898dbd98f05f6cd749615d44d58eaa162be99\`
 - Output: \`residue-result.json\`
 - Output SHA-256: \`20270d4924cea650e06a2c73de45f9950922296f263c419f9d9e1ad778dc21a9\`
 - Runtime: Python 3.13.5, NumPy 2.3.5, SciPy 1.17.0, mpmath 1.3.0.
