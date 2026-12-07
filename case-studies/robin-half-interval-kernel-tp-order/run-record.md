@@ -104,3 +104,33 @@ This agrees in sign and scale with the finite-product inverse-Laplace exploratio
 - Output: \`residue-result.json\`
 - Output SHA-256: \`20270d4924cea650e06a2c73de45f9950922296f263c419f9d9e1ad778dc21a9\`
 - Runtime: Python 3.13.5, NumPy 2.3.5, SciPy 1.17.0, mpmath 1.3.0.
+
+
+## Interval-certified full homogeneous CDF TP3 failure
+
+The closed homogeneous transform was used to compute exact spectral residues. The first 30 roots were bracketed with width \(2\times10^{-60}\); endpoint signs were verified with outward-rounded interval arithmetic at 80 digits. The residue formula was evaluated over these root intervals. The omitted modes were bounded analytically using \(|d_n|\le20/[(n-1)^2\pi^2]\).
+
+For the nine positive arguments in the fixed 3-by-3 minor, the smallest time difference is \(t_{\min}=0.57554737\). The absolute tail is bounded by \(1.184\times10^{-2223}\). The determinant interval is strictly negative:
+
+\[
+[-1.534080650447504\times10^{-7},
+ -1.534080650447503\times10^{-7}].
+\]
+
+This certifies that the complete homogeneous smoothing CDF is not TP3 for \(a=1,b=2,L=0.5,d=0.1\). Combined with the source's log-concavity/TP2 result, its translation kernel has exact TP order two for this parameter set.
+
+### Exact interval-certification files
+
+- Input: \`interval-input.json\`
+- Input SHA-256: \`4dfd2be46d40cf271383731351fb8b506872d952bf3008de715a134b3fbbc286\`
+- Script: \`certify_fullF_tp3.py\`
+- Script SHA-256: \`02b46e95119e7e9e7326eed789c89bf85e42f3b752b7b774aa16de9dbd2cca1f\`
+- Native output: \`interval-result.json\`
+- Output SHA-256: \`3ea52053ce4539cbbcc977726d058608009cfce18bb2f28e0bae619395aa5301\`
+- Environment: Python 3.13.5, Linux x86_64, mpmath interval precision 80 digits, working precision 100 digits.
+
+
+## Final certification status
+
+The earlier finite-product and finite-residue explorations have been superseded by the interval certificate in \`interval-input.json\`, \`certify_fullF_tp3.py\`, and \`interval-result.json\`. The exact homogeneous transform gives the spectral residues directly; the first 30 roots are interval-enclosed and the remaining residue tail is bounded analytically by \(1.184\times10^{-2223}\) at the smallest matrix argument. The determinant interval is strictly negative. The complete homogeneous smoothing CDF is therefore certified not TP3 for the stated parameters.
+
