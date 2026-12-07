@@ -30,8 +30,7 @@ dVdc = sp.factor(sp.diff(Vc, c))
 V0 = sp.simplify(Vx.subs({x: 0, e: eps}))
 Vmid = sp.simplify(Vx.subs({x: sp.Rational(1, 2), e: eps}))
 Vfun = sp.lambdify((x, e), Vx, "numpy")
-
-# Test differential-operator conjugation on a smooth function satisfying
+# Test the differential-operator conjugation on a smooth function satisfying
 # the original Robin endpoint conditions f'(0)=a f(0), f'(1)=-b f(1).
 f_expr = 1 + a * x + (b - 2 * a) * x**2 + (a - b) * x**3
 psi_expr = m**sp.Rational(1, 4) * f_expr
@@ -49,23 +48,24 @@ effective_a = a / np.sqrt(1 + eps)
 effective_b = b / np.sqrt(1 + eps)
 boundary_left_residual = abs(left_log_derivative - effective_a)
 boundary_right_residual = abs(right_log_derivative + effective_b)
+xs = np.linspace(0.0, 0.5, 10001)
+vs = np.asarray(Vfun(xs, eps), dtype=float)
+monotone = bool(np.all(np.diff(vs) >= -1e-10))
 
 k = np.sqrt(2 * eps / (1 + eps))
 optical_length = 2 * np.sqrt(1 + eps) * ellipe(k * k) / np.pi
 boundary_scale = 1 / np.sqrt(1 + eps)
 
-# Test the unitary norm identity for a nontrivial smooth function.
+# Test the exact unitary norm identity for a nontrivial smooth function.
 f = lambda z: 1.0 + z + z * z
 mfun = lambda z: 1.0 + eps * np.cos(2 * np.pi * z)
 original_norm = quad(lambda z: mfun(z) * f(z) ** 2, 0, 1, epsabs=1e-13)[0]
 transformed_norm = quad(
     lambda z: np.sqrt(mfun(z)) * (mfun(z) ** 0.25 * f(z)) ** 2,
-    0, 1, epsabs=1e-13,
+    0,
+    1,
+    epsabs=1e-13,
 )[0]
-
-xs = np.linspace(0.0, 0.5, 10001)
-vs = np.asarray(Vfun(xs, eps), dtype=float)
-monotone = bool(np.all(np.diff(vs) >= -1e-10))
 
 result = {
     "epsilon": eps,
