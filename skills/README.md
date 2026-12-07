@@ -17,6 +17,19 @@ The canonical Agent Skills live in [`.agents/skills/`](../.agents/skills/). Code
 | [academic-writing](../.agents/skills/academic-writing/SKILL.md) | Drafting and auditing a scholarly manuscript |
 | [journal-publication](../.agents/skills/journal-publication/SKILL.md) | Selecting journals, preparing submissions, and responding to peer review |
 
+## ChatGPT/Work plugin source
+
+The following four workflow skills are maintained under this directory as source instructions for the private AI Research OS plugin. They provide a cross-surface distribution for ChatGPT web/Work and are distinct from the ten canonical Codex Agent Skills under `.agents/skills/`.
+
+| Plugin skill | Use |
+|---|---|
+| [research-controller](research-controller/SKILL.md) | Route research tasks, recover prior work, set acceptance criteria, and coordinate stages. |
+| [research-discovery](research-discovery/SKILL.md) | Search and compare literature using the eight-step research-comparison protocol, identify gaps, and assess originality. |
+| [scientific-development](scientific-development/SKILL.md) | Develop proofs and physical models, run computations, validate results, and preserve provenance. |
+| [publication-workflow](publication-workflow/SKILL.md) | Write manuscripts, select journals, prepare submissions, and answer reviewers. |
+
+The high-energy-theory-research specialist skill remains separately maintained and should be reused for substantial high-energy theory work. See the [AI Research OS operating protocol](../docs/AI_RESEARCH_OS.md).
+
 ## Template library
 
 - [Theory card](../templates/theory-card.md)
