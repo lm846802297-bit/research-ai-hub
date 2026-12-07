@@ -10,6 +10,8 @@ A Research OS v1.1.0 pilot comparing the homogeneous Robin diffusion operator wi
 - `relationship-map.md` — typed relation graph with authorized and rejected edges.
 - `transfer-certificate.md` — authorized and rejected transfers.
 - `PILOT_REPORT.md` — acceptance, provenance, and results.
+- `run-record.md` — AI model, prompt, source corpus, and evaluation provenance.
+- `pilot-prompt.md` — exact prompt used for the structured comparison.
 
 ## Main conclusion
 
