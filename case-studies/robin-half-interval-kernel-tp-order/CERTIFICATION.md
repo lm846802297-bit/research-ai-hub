@@ -147,3 +147,5 @@ Thus \(K_F\) has a negative ordered 3-by-3 minor and fails TP3.
 ## 5. Consequence for the crossing-count programme
 
 The complete smoothing kernel is TP2 but not TP3 in this homogeneous example. The source's one-crossing mechanism remains explained by TP2 plus a one-sign-change convolution input. A general two-sign-change / multiple-crossing bound cannot be obtained by assuming TP3 of this same smoothing kernel.
+
+The source manuscript's smoothing function is (G(0)F_{\\rm norm}) with (G(0)=1/5>0). Multiplication by this positive constant multiplies every 3-by-3 minor by (G(0)^3), so the negative sign applies to the source-normalized smoothing kernel as well.
