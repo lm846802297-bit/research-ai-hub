@@ -34,3 +34,8 @@ Research OS includes theory cards, multi-axis relation classification, relation-
 ## Worked case studies
 
 See [case studies](case-studies/README.md) for source-grounded applications of the theory-comparison and transfer-validation workflow.
+
+## Worked case studies
+
+- [Homogeneous Robin diffusion ↔ quantum Robin Hamiltonian](case-studies/robin-diffusion-quantum-robin/README.md)
+- [Nonuniform Robin diffusion ↔ effective Schrödinger operator](case-studies/nonuniform-robin-liouville/README.md)
