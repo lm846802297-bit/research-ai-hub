@@ -31,11 +31,14 @@ See [INSTALL.md](INSTALL.md) for Windows PowerShell setup, repository-local Code
 
 Research OS includes theory cards, multi-axis relation classification, relation-specific transfer authorization, and reusable comparison/transfer certificates. See the [v1.1 absorption audit](audits/research-os-v1.1-absorption-audit.md) for the source comparison and scope of the additions.
 
+## Repository responsibilities and reuse
+
+Research AI Hub maintains reusable Research OS skills and general-purpose templates, including [theory cards](templates/theory-card.md), [comparison matrices](templates/comparison-matrix.md), [transfer certificates](templates/transfer-certificate.md), and [computation and validation provenance records](templates/computation-provenance.md). The separate [AI-Assisted Comparative Research project](https://github.com/lm846802297-bit/ai-assisted-comparative-research) maintains its methodology research, benchmark designs and evaluations, and project-specific cases, including the variational-principle and path-space studies. Project-specific extensions to a general template remain with their research project.
+
+The [case-study index](case-studies/README.md) is the entry point for the Robin pilot records maintained here. Original manuscripts, data, and results remain authoritative in their owning research repositories. Link to a case rather than maintaining a second, independently edited case record.
+
+For a fixed experiment or citation, record the source repository, full commit ID, exact file path, and relevant source and input hashes. Record the exact template, prompt, and model versions when they are part of the evidence. A link to a moving branch can help navigation but does not identify a fixed source version. Any snapshot retained for reproducibility must identify its source and be labeled as a snapshot.
+
 ## Worked case studies
 
-See [case studies](case-studies/README.md) for source-grounded applications of the theory-comparison and transfer-validation workflow.
-
-## Worked case studies
-
-- [Homogeneous Robin diffusion ↔ quantum Robin Hamiltonian](case-studies/robin-diffusion-quantum-robin/README.md)
-- [Nonuniform Robin diffusion ↔ effective Schrödinger operator](case-studies/nonuniform-robin-liouville/README.md)
+See the [case-study index](case-studies/README.md) for the current Robin pilots and other source-grounded applications of the theory-comparison and transfer-validation workflow.
