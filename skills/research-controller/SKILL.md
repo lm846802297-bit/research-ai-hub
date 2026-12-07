@@ -38,14 +38,18 @@ Use personal context for prior decisions that are not already available in the c
 
 ## 4. Use a consistent comparison method
 
-For comparisons of papers, theories, models, or theorems, apply these six steps:
+For comparisons of papers, theories, models, or theorems, apply these eight steps:
 
-1. Concept decomposition: extract the exact definitions and claims.
-2. Common structure: identify what the objects genuinely share.
-3. Difference localization: locate mathematical, physical, logical, and evidential differences.
-4. Relation classification: determine inclusion, extension, equivalence, competition, or complementarity.
-5. Originality assessment: identify what each work contributes beyond prior work.
-6. Primary-source verification: check the original papers, equations, proofs, data, and versions.
+1. Concept decomposition: extract exact objects, definitions, claims, and assumptions.
+2. Unified comparison coordinates: compare each source using the same axes—objects, definitions, assumptions, relations, methods, results/observables, interpretation, and evidence.
+3. Common-structure identification: identify genuinely shared mathematical, logical, mechanistic, or inferential structures.
+4. Key-difference localization: locate differences in definitions, domains, assumptions, boundary conditions, mechanisms, proofs, observables, or evidence.
+5. Theory-relation determination: classify inclusion, generalization, specialization, equivalence, reduction, competition, complementarity, or non-correspondence using explicit criteria.
+6. Originality assessment: identify each work's exact contribution relative to the closest prior work.
+7. New-question generation: formulate concrete, testable questions or candidate propositions from unresolved structural differences.
+8. Primary-source and result verification: check the original papers, equations, proofs, code, calculations, and data.
+
+Do not infer equivalence from similar terminology or infer novelty merely because a search did not find a result.
 
 Do not infer equivalence from similar terminology or infer novelty merely because a search did not find a result.
 
