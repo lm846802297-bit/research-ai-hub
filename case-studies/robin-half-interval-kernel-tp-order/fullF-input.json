@@ -1,0 +1,10 @@
+{
+  "left_robin_a": 1.0,
+  "right_robin_b": 2.0,
+  "half_interval_length_L": 0.5,
+  "cut_distance_d": 0.1,
+  "product_truncations": [160, 240, 320],
+  "precision_digits": 50,
+  "t_points": [2.79046882, 4.10200854, 4.90647683],
+  "u_points": [0.81803785, 1.93449879, 2.21492145]
+}

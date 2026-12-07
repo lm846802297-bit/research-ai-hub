@@ -1,0 +1,17 @@
+{
+  "atom_mass": 0.5,
+  "exponential_rate": 1.0,
+  "t_points": [3.0, 4.0, 4.5],
+  "u_points": [1.0, 2.5, 3.5],
+  "kernel_matrix": [
+    [0.9323323583816936, 0.6967346701436833, 0.0],
+    [0.9751064658160681, 0.888434919925785, 0.6967346701436833],
+    [0.9849013082888407, 0.9323323583816936, 0.8160602794142788]
+  ],
+  "determinant": -0.005989758291391553,
+  "TP3_at_test_minor": false,
+  "python": "3.13.5",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "numpy": "2.3.5",
+  "interpretation": "negative ordered 3x3 minor disproves TP3 for this elementary delay CDF"
+}

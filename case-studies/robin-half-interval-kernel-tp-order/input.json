@@ -1,0 +1,6 @@
+{
+  "atom_mass": 0.5,
+  "exponential_rate": 1.0,
+  "t_points": [3.0, 4.0, 4.5],
+  "u_points": [1.0, 2.5, 3.5]
+}
