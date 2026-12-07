@@ -74,3 +74,33 @@ This is finite-product numerical evidence only. A rigorous tail enclosure is sti
 - Native output: \`fullF-result.json\`
 - Output SHA-256: \`f35d6b922e38d1f6492e9fbee7e5069b16a93b2e86a6f46f9d8e2549e33340ea\`
 - Runtime: Python 3.13.5, NumPy 2.3.5, SciPy 1.17.0, mpmath 1.3.0.
+
+
+## Residue-based full-CDF exploration
+
+A second representation uses the closed homogeneous transform
+
+\[
+\widehat F_{\rm norm}(p)
+=
+\frac{(a+b+ab)\cosh(\sqrt p\,L)\cosh(\sqrt p\,d)}
+{p[(a+b)\cosh\sqrt p+(\sqrt p+ab/\sqrt p)\sinh\sqrt p]}.
+\]
+
+The residues at the full Robin poles were computed using the first \(J=500\) zeros in the product formula, retaining the first 30 spectral terms in the time-domain series. The resulting 3-by-3 determinant is
+
+\[
+-1.5306441794588681954\times10^{-7}.
+\]
+
+This agrees in sign and scale with the finite-product inverse-Laplace exploration. The spectral residue tail is not yet rigorously bounded.
+
+### Exact files and hashes
+
+- Input: \`residue-input.json\`
+- Input SHA-256: \`224a3b6712d8d8f4a335d31d3a33b05d68581d3ffa5c702f7178486aaef76e74\`
+- Script: \`residue_tp3.py\`
+- Script SHA-256: \`505a468851dbe7a7fbb90d7d18147f5cf37c1f73b01beaf1448b71495daf1362\`
+- Output: \`residue-result.json\`
+- Output SHA-256: \`20270d4924cea650e06a2c73de45f9950922296f263c419f9d9e1ad778dc21a9\`
+- Runtime: Python 3.13.5, NumPy 2.3.5, SciPy 1.17.0, mpmath 1.3.0.
