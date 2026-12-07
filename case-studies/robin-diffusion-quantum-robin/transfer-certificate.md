@@ -2,10 +2,10 @@
 
 ## A. Claim identity
 
-- Certificate ID: `TC-ROBIN-QM-001`
+- Certificate ID: \`TC-ROBIN-QM-001\`
 - Project: Research OS v1.1.0 pilot
-- Source theory: `TD-ROBIN-HOM`
-- Target theory: `TQ-ROBIN-HAM`
+- Source theory: \`TD-ROBIN-HOM\`
+- Target theory: \`TQ-ROBIN-HAM\`
 - Responsible researcher: project owner
 - Independent reviewer: pending separate human review
 
@@ -14,10 +14,10 @@
 ### Source
 
 - Manuscript: *Crossing and Recrossing of Cumulative Capture Probabilities in One-Dimensional Robin Diffusion*
-- Repository: `lm846802297-bit/robin-capture-jsp` (private)
-- Authoritative PDF SHA-256: `52b4865f78bee6a366690dfb787534c1a540d5e091120a84b8ed4d378f976f58`
+- Repository: \`lm846802297-bit/robin-capture-jsp\` (private)
+- Authoritative PDF SHA-256: \`52b4865f78bee6a366690dfb787534c1a540d5e091120a84b8ed4d378f976f58\`
 - Relevant statement: §2, Theorem 1
-- Working TeX SHA-256: `5dd557ebc9e16af0aed12c4fac291adf5a03b0a90e8df73a91b744771b4aa7c9`
+- Working TeX SHA-256: \`5dd557ebc9e16af0aed12c4fac291adf5a03b0a90e8df73a91b744771b4aa7c9\`
 
 ### Target
 
@@ -28,7 +28,7 @@
 
 ### Authorized source claim
 
-The positive Robin Laplacian (L_{a,b}) on (L^2(0,1)), with
+The positive Robin Laplacian $L_{a,b}$ on $L^2(0,1)$, with
 
 \[
 D(L_{a,b})=
@@ -56,7 +56,7 @@ H_{a,b}
 
 ### Authorized conclusion
 
-If (K_D) has eigenvalue (gamma_n), then the corresponding quantum energy is
+If $K_D$ has eigenvalue $\gamma_n$, then the corresponding quantum energy is
 
 \[
 E_n=\frac{\hbar^2}{2M_qD}\gamma_n.
@@ -72,7 +72,7 @@ Reason:
 - the diffusion observables are wall-resolved first-capture probabilities for a killed Markov process;
 - real-Robin quantum evolution is unitary;
 - real Robin boundary conditions imply zero quantum probability current at both endpoints;
-- the target model has no absorbing wall-capture observable matching (A_L,A_R).
+- the target model has no absorbing wall-capture observable matching $A_L,A_R$.
 
 The common operator spectrum does not preserve the physical meaning of the boundary observables.
 
@@ -82,7 +82,7 @@ The common operator spectrum does not preserve the physical meaning of the bound
 |---|---|---|
 | Exact source Robin domain recovered | SOURCE_CHECKED | Source manuscript §2 |
 | Target Robin operator and quadratic form recovered | SOURCE_CHECKED | Arendt Theorem 3.4.8 |
-| Unitary map (U) verified | MAPPING_CHECKED | Norm identity |
+| Unitary map $U$ verified | MAPPING_CHECKED | Norm identity |
 | Operator scaling verified | RELATION_ESTABLISHED | Direct substitution |
 | Imaginary-time semigroup scaling verified | RELATION_ESTABLISHED | Exponent identity |
 | Spectral transfer derived | TRANSFER_PROVED | Eigenvalue relation |
@@ -92,8 +92,7 @@ The common operator spectrum does not preserve the physical meaning of the bound
 
 ## F. Counterexample / negative control
 
-For variable diffusivity, natural-scale diffusion has (mathcal A_{NS}=D(x)partial_x^2), while Fick diffusion has (mathcal A_F=partial_x(D(x)partial_x)=D(x)partial_x^2+D'(x)partial_x). The additional first-order term invalidates a blanket identification when (D'
-e0).
+For variable diffusivity, natural-scale diffusion has $\mathcal A_{NS}=D(x)\partial_x^2$, while Fick diffusion has $\mathcal A_F=\partial_x(D(x)\partial_x)=D(x)\partial_x^2+D'(x)\partial_x$. The additional first-order term invalidates a blanket identification when $D'\ne0$.
 
 ## G. Final disposition
 
