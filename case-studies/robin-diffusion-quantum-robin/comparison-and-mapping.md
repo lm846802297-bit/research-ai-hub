@@ -144,7 +144,7 @@ With
 the semigroups coincide after the unitary identification:
 
 \[
-\boxed{P_t=Q_{\tau(t)}.}
+\boxed{U P_t U^{-1}=Q_{\tau(t)}.}
 \]
 
 This equality is an imaginary-time heat-semigroup correspondence. The real-time quantum group (e^{-itH/hbar}) is unitary and is not the diffusion semigroup.
