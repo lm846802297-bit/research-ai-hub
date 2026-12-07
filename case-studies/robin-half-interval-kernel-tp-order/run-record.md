@@ -128,3 +128,9 @@ This certifies that the complete homogeneous smoothing CDF is not TP3 for \(a=1,
 - Native output: \`interval-result.json\`
 - Output SHA-256: \`3ea52053ce4539cbbcc977726d058608009cfce18bb2f28e0bae619395aa5301\`
 - Environment: Python 3.13.5, Linux x86_64, mpmath interval precision 80 digits, working precision 100 digits.
+
+
+## Final certification status
+
+The earlier finite-product and finite-residue explorations have been superseded by the interval certificate in \`interval-input.json\`, \`certify_fullF_tp3.py\`, and \`interval-result.json\`. The exact homogeneous transform gives the spectral residues directly; the first 30 roots are interval-enclosed and the remaining residue tail is bounded analytically by \(1.184\times10^{-2223}\) at the smallest matrix argument. The determinant interval is strictly negative. The complete homogeneous smoothing CDF is therefore certified not TP3 for the stated parameters.
+
