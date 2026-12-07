@@ -141,7 +141,7 @@ With
 \boxed{\tau=\frac{2M_qD}{\hbar}t,}
 \]
 
-the two semigroups coincide:
+the semigroups coincide after the unitary identification:
 
 \[
 \boxed{P_t=Q_{\tau(t)}.}
