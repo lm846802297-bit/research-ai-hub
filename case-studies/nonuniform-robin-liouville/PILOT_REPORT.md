@@ -148,6 +148,28 @@ This is an exact rewriting of the source spectral condition, not a new independe
 
 The source also gives a smooth symmetric recrossing example with positive leading late-time flux. That result means the leading-mode condition alone does not classify every intermediate-time recrossing; the full spectrum remains relevant.
 
+
+## 5A. Boundary-impedance interpretation
+
+At the first DN eigenvalue, the transformed fundamental solutions have Wronskian one and \(\widetilde S'(\ell_h)=0\). Defining
+
+\[
+\mathcal Z_N(\gamma)
+=
+\frac{\widetilde C(\ell_h,\gamma)}
+{\widetilde C'(\ell_h,\gamma)}
+\]
+
+gives \(\mathcal Z_N=-\widetilde S(\ell_h)\widetilde C(\ell_h)\). The modal threshold is therefore
+
+\[
+\frac1{a_{\rm eff}}+\frac1{b_{\rm eff}}
+<-2\mathcal Z_N(\gamma).
+\]
+
+This expresses the leading-mode reversal in terms of the effective Schrödinger boundary impedance. It is a direct reformulation of the source's Eq. (9), not a new independent theorem.
+
+
 ## 6. Numerical verification
 
 The script \`verify_liouville_robin.py\` used \(\epsilon=0.15\), \(a=1.2\), \(b=2.1\), and a cubic test function satisfying both original Robin endpoint conditions.
