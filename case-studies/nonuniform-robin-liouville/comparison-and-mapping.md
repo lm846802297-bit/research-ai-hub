@@ -201,6 +201,61 @@ M_{\rm eff,crit}=\frac{3}{\epsilon}+O(1).
 
 Thus the source's inverse-modulation scaling of the boundary reactivities is preserved in the effective quantum boundary parameters.
 
+
+## 5A. Boundary-impedance form of the modal threshold
+
+At the first DN eigenvalue \(\gamma\), let \(\widetilde C,\widetilde S\) be the effective Schrödinger fundamental solutions initialized at the midpoint by
+
+\[
+\widetilde C(0)=1,\quad \widetilde C'(0)=0,
+\qquad
+\widetilde S(0)=0,\quad \widetilde S'(0)=1.
+\]
+
+Their Wronskian is
+
+\[
+\widetilde C\,\widetilde S'
+-\widetilde C'\,\widetilde S=1.
+\]
+
+At the DN eigenvalue, \(\widetilde S'(\ell_h)=0\), so
+
+\[
+-\widetilde C'(\ell_h)\widetilde S(\ell_h)=1.
+\]
+
+Define the Neumann-to-Dirichlet endpoint impedance
+
+\[
+\mathcal Z_N(\gamma)
+=
+\frac{\widetilde C(\ell_h,\gamma)}
+{\widetilde C'(\ell_h,\gamma)}.
+\]
+
+The Wronskian identity gives
+
+\[
+\mathcal Z_N(\gamma)
+=
+-\widetilde S(\ell_h,\gamma)
+ \widetilde C(\ell_h,\gamma).
+\]
+
+Consequently the leading-mode reversal threshold can be written as
+
+\[
+\boxed{
+\frac1{a_{\rm eff}}+\frac1{b_{\rm eff}}
+<
+-2\mathcal Z_N(\gamma).
+}
+\]
+
+This is a boundary-impedance representation of the source's modal criterion. It is derived from the source criterion and the transformed fundamental-solution Wronskian; it is not an independent new theorem.
+
+
 ## 6. What transfers and what remains diffusion-specific
 
 **Exact transfer under the unitary map**
