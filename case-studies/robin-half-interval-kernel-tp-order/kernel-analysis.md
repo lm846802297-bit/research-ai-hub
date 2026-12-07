@@ -97,13 +97,22 @@ Then
 \end{pmatrix}.
 \]
 
-Its determinant is
+Put \(q=e^{-1/2}\). Direct determinant reduction gives the exact factorization
 
 \[
-\boxed{\det[K_G(t_i,u_j)]\approx -5.989758291391553\times10^{-3}<0.}
+\det[K_G(t_i,u_j)]
+=
+-\frac{q^2(q-1)^2(2q-1)(q^2+q+1)}{4}.
 \]
 
-Therefore this elementary delay CDF is TP\(_2\) but not TP\(_3\).
+Since \(q=e^{-1/2}>1/2\), every factor except the leading minus sign is positive. Hence
+
+\[
+\boxed{\det[K_G(t_i,u_j)]
+\approx -5.989758291391553\times10^{-3}<0.}
+\]
+
+Therefore this elementary delay CDF is TP\(_2\) but not TP\(_3\). The negative minor is established analytically; the decimal value is its numerical evaluation.
 
 This shows that the spectral product's individual delay factors do not automatically provide higher-order total positivity. The total CDF \(F\) of the complete sum may still have stronger properties through its full convolution structure; that must be checked directly.
 
