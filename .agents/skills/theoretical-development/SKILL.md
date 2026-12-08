@@ -5,48 +5,45 @@ description: Develop mathematical and physical theories from a defined research 
 
 # Theoretical Development
 
-## Objective
-
-Convert a well-scoped research question into a precise mathematical or physical result, with explicit assumptions, derivations, interpretation, and a verification plan.
+Convert a defined scientific or mathematical question into a precise result. The model and derivation are instruments for answering the question.
 
 ## Required starting point
 
-Before deriving, inspect the approved research question and acceptance criteria; relevant primary literature and project notes; existing equations, code, and validated results in the owning repository; and established notation, conventions, and parameter regimes.
-
-Reuse reliable prior results. Do not restart completed derivations or calculations without a concrete reason.
+Recover the central question, evidence-backed gap, intended contribution, and predeclared acceptance criteria. Inspect relevant primary literature, project notes, source code, data, and previously validated results. Reuse reliable work rather than restarting it.
 
 ## Workflow
 
-1. **State the target.** Write the desired result in one precise sentence. Identify whether it is a theorem, identity, model, mechanism, bound, asymptotic result, or prediction.
-2. **Fix the mathematical setting.** Define variables, spaces, domains, dimensions, units, boundary/initial conditions, sign conventions, and parameter regimes.
-3. **List assumptions.** Separate fundamental assumptions, modelling choices, approximations, and technical regularity conditions. State where each enters.
-4. **Establish the baseline.** Derive or cite the governing equations and known limiting cases before introducing new structure.
-5. **Construct the argument.** Develop the derivation in explicit steps. For each nontrivial step, state the identity, theorem, approximation, or physical principle being used.
-6. **Check internal consistency.** Verify dimensions, signs, normalization, symmetries, conservation laws, limiting cases, positivity/stability conditions, and compatibility of boundary conditions as relevant.
-7. **Formulate the result.** State the proposition/theorem or physical claim with exact hypotheses and conclusion. Keep proof separate from interpretation.
-8. **Identify the novelty boundary.** Compare the result with the closest prior results; route to comparative-analysis and originality-assessment when needed.
-9. **Design decisive tests.** Specify analytic checks, counterexamples, numerical benchmarks, independent derivations, or physical consistency tests that can distinguish a correct result from a plausible but incorrect one.
-10. **Freeze acceptance criteria.** Define what must pass before the result is considered complete. Do not add unrelated checks at the end.
+1. **State the target result.** Write the desired theorem, identity, mechanism, bound, asymptotic law, or prediction in one precise sentence. Explain which part of the research question it answers.
+2. **Establish the baseline.** Define the known equations, established results, limiting cases, and physical or mathematical setting before introducing the new construction.
+3. **Identify the new mechanism or construction.** Explain why it is the relevant route from the unresolved question to the target result. Distinguish the proposed mechanism from standard ingredients.
+4. **Fix the formal setting.** Define variables, spaces, domains, dimensions, units, boundary/initial conditions, sign conventions, parameter regimes, and regularity assumptions.
+5. **Separate assumptions.** Record fundamental assumptions, modelling choices, approximations, and technical hypotheses. State where each enters and which results depend on it.
+6. **Build the derivation in dependency order.** Derive only the intermediate identities, equations, lemmas, or amplitudes needed for the central result. For each step, state the mathematical identity, theorem, approximation, or physical principle used.
+7. **Formulate the central result.** State the proposition, theorem, mechanism, or prediction with exact hypotheses and conclusion. Keep the proof or derivation separate from interpretation.
+8. **Extract the scientific consequence.** Connect the result to an observable, measurable signal, parameter relation, stability criterion, corollary, sharpness statement, example, or asymptotic consequence. For a benchmark application, distinguish its numerical values from the general result.
+9. **Plan decisive verification.** Select analytic checks, counterexamples, independent derivations, numerical benchmarks, or physical consistency tests that target named failure modes. Set acceptance criteria before execution.
+10. **Route specialized work.** Use proof-verification for rigorous proof and selective Lean formalization; scientific-computing for numerical execution and provenance; physics-validation for physical consistency; comparative-analysis and originality-assessment when prior-work relations affect the claim.
 
 ## Required deliverables
 
 - Target statement and contribution type.
+- Baseline and new mechanism/construction.
 - Definitions, conventions, and assumptions ledger.
-- Step-by-step derivation with equation references.
+- Derivation dependency map and step-by-step derivation.
 - Formal theorem/proposition or precise physical claim.
-- Physical/mathematical interpretation.
-- Consistency checks and their outcomes.
-- Comparison to closest prior results.
-- Verification plan and predeclared acceptance criteria.
-- Open items that materially affect the conclusion.
+- Observable, mathematical consequence, or benchmark prediction.
+- Verification plan, acceptance criteria, and outcomes.
+- Closest-prior-result comparison and material open items.
 
 ## Quality rules
 
-- Never hide an assumption inside an algebraic step.
-- Preserve quantifiers, domains, parameter restrictions, and boundary conditions.
+- The scientific question determines the model; do not select a model and then search for a question to justify it.
+- Never hide assumptions inside algebra.
+- Preserve quantifiers, domains, parameter restrictions, units, and boundary conditions.
 - Distinguish exact identities from approximations and asymptotic statements.
 - Distinguish a derivation from an independent verification of that derivation.
 - Do not promote a numerical pattern to a theorem without proof.
-- Do not claim a physical mechanism from a fit or correlation alone.
-- Do not weaken a proven result because unrelated project tasks remain unfinished.
-- Keep the argument focused on the original research objective.
+- Do not infer a physical mechanism from a fit or correlation alone.
+- Do not run scans or calculations that do not affect the central result, its interpretation, or a necessary validation.
+- State the result at the strongest level actually established.
+- Do not weaken a proven result because unrelated project work remains unfinished.
