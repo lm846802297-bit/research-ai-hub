@@ -1,51 +1,41 @@
 # Research OS Skills
 
-The canonical Agent Skills live in [`.agents/skills/`](../.agents/skills/). Codex discovers repository skills from this standard directory. Each skill includes a required `SKILL.md` and optional ChatGPT UI metadata at `agents/openai.yaml`.
+Canonical Agent Skills live in .agents/skills/. Codex discovers them from this repository location.
 
-## Skill catalog and routing
+## Project-level entry points
 
-| Skill | Use when |
+| Skill | Use |
 |---|---|
-| [research-discovery](../.agents/skills/research-discovery/SKILL.md) | Defining and prioritizing a research question |
-| [literature-review](../.agents/skills/literature-review/SKILL.md) | Searching, extracting, and synthesizing primary literature |
-| [comparative-analysis](../.agents/skills/comparative-analysis/SKILL.md) | Comparing papers, theories, concepts, structures, and licensed inferences |
-| [originality-assessment](../.agents/skills/originality-assessment/SKILL.md) | Determining the contribution boundary against prior work |
-| [theoretical-development](../.agents/skills/theoretical-development/SKILL.md) | Constructing models, derivations, theorems, and physical mechanisms |
-| [proof-verification](../.agents/skills/proof-verification/SKILL.md) | Auditing mathematical arguments, theorem transfers, and Lean formalizations |
-| [scientific-computing](../.agents/skills/scientific-computing/SKILL.md) | Executing, validating, and archiving reproducible calculations |
-| [physics-validation](../.agents/skills/physics-validation/SKILL.md) | Testing physical consistency and interpretation |
-| [academic-writing](../.agents/skills/academic-writing/SKILL.md) | Drafting and auditing a scholarly manuscript |
-| [journal-publication](../.agents/skills/journal-publication/SKILL.md) | Selecting journals, preparing submissions, and responding to peer review |
+| [problem-driven-research](../.agents/skills/problem-driven-research/SKILL.md) | Turn an unresolved question into a contribution chain, verification plan, and manuscript argument map. |
+| [research-controller](../.agents/skills/research-controller/SKILL.md) | Classify tasks, recover prior work, route specialist skills, and close stages. |
 
-## ChatGPT/Work plugin source
+## Specialist skills
 
-The following four workflow skills are maintained under this directory as source instructions for the private AI Research OS plugin. They provide a cross-surface distribution for ChatGPT web/Work and are distinct from the ten canonical Codex Agent Skills under `.agents/skills/`.
-
-| Plugin skill | Use |
+| Skill | Use |
 |---|---|
-| [research-controller](research-controller/SKILL.md) | Route research tasks, recover prior work, set acceptance criteria, and coordinate stages. |
-| [research-discovery](research-discovery/SKILL.md) | Search and compare literature using the eight-step research-comparison protocol, identify gaps, and assess originality. |
-| [scientific-development](scientific-development/SKILL.md) | Develop proofs and physical models, run computations, validate results, and preserve provenance. |
-| [publication-workflow](publication-workflow/SKILL.md) | Write manuscripts, select journals, prepare submissions, and answer reviewers. |
+| [research-discovery](../.agents/skills/research-discovery/SKILL.md) | Define research questions and evidence-backed gaps. |
+| [literature-review](../.agents/skills/literature-review/SKILL.md) | Retrieve and synthesize primary literature. |
+| [comparative-analysis](../.agents/skills/comparative-analysis/SKILL.md) | Compare theories, structures, and licensed inferences. |
+| [originality-assessment](../.agents/skills/originality-assessment/SKILL.md) | Determine contribution boundaries. |
+| [theoretical-development](../.agents/skills/theoretical-development/SKILL.md) | Construct models, derivations, theorems, and mechanisms. |
+| [proof-verification](../.agents/skills/proof-verification/SKILL.md) | Audit proofs, theorem transfers, and Lean formalizations. |
+| [scientific-computing](../.agents/skills/scientific-computing/SKILL.md) | Execute, validate, and archive calculations. |
+| [physics-validation](../.agents/skills/physics-validation/SKILL.md) | Test physical consistency and interpretation. |
+| [academic-writing](../.agents/skills/academic-writing/SKILL.md) | Draft and audit manuscripts as coherent arguments. |
+| [journal-publication](../.agents/skills/journal-publication/SKILL.md) | Select journals, prepare submissions, and respond to peer review. |
 
-The high-energy-theory-research specialist skill remains separately maintained and should be reused for substantial high-energy theory work. See the [AI Research OS operating protocol](../docs/AI_RESEARCH_OS.md).
+## ChatGPT / Work plugin source
 
-## Template library
+The private plugin distribution is maintained under skills/ and is separate from the canonical Agent Skills. Rebuild it from reviewed canonical sources after merge. The high-energy-theory-research specialist skill remains separate.
 
+## Templates
+- [Research architecture](../templates/research-architecture.md)
 - [Theory card](../templates/theory-card.md)
-- [Theory comparison matrix](../templates/comparison-matrix.md)
-- [Theory-transfer certificate](../templates/transfer-certificate.md)
-- [AI comparison run record](../templates/ai-comparison-run.md)
+- [Comparison matrix](../templates/comparison-matrix.md)
+- [Transfer certificate](../templates/transfer-certificate.md)
+- [AI comparison run](../templates/ai-comparison-run.md)
 - [Computation provenance](../templates/computation-provenance.md)
 - [Originality report](../templates/originality-report.md)
 
 ## General rules
-
-- Separate source-grounded facts, analysis, hypotheses, and unresolved questions.
-- Cite primary sources for claims about prior work.
-- Preserve definitions, assumptions, notation, and scope.
-- Do not infer novelty from absence of search results.
-- Do not report calculations, proofs, or external actions as completed unless execution evidence exists.
-- Save project-specific outputs in the relevant project repository, not in this shared workflow repository.
-- Follow the repository's AGENTS.md and RESEARCH_COMPUTE_POLICY.md.
-- Chain skills only when the task needs them; do not run the entire catalog for every request.
+Separate source facts, analysis, hypotheses, and unresolved items. Cite primary sources. Preserve definitions, assumptions, notation, and scope. Do not infer novelty from absent search results. Do not report work as completed without evidence. Keep project-specific outputs in their owning repository. Chain only the skills needed for the question.
