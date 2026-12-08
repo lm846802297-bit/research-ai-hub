@@ -1,0 +1,1 @@
+Use the canonical project-level workflow in ../.agents/skills/problem-driven-research/SKILL.md. The private ChatGPT/Work plugin distribution should be rebuilt from the reviewed canonical skill when this change is merged.
