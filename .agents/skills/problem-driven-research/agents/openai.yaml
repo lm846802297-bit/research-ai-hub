@@ -1,0 +1,4 @@
+interface:
+  display_name: "Problem-Driven Research"
+  short_description: "Build research from question to result"
+  default_prompt: "Use Problem-Driven Research to structure this project from the unresolved question to its verifiable result and paper argument."
