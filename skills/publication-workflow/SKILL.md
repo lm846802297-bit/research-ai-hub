@@ -5,95 +5,35 @@ description: Use when the user needs manuscript planning or writing, journal sel
 
 # Publication Workflow
 
-Turn established research into a clear, source-grounded manuscript and a complete submission package.
+Turn established research into a coherent manuscript whose structure makes the scientific question, original contribution, derivation, and evidence visible.
 
-## 1. Establish the paper's contribution before drafting
+## 1. Establish the contribution
+Identify the unresolved problem, closest prior work, exact gap, new mechanism/construction/theorem/method, principal result, observable or mathematical consequence, and supporting evidence. Separate the central contribution from supporting calculations and benchmark applications.
 
-Identify:
+## 2. Build a section-level argument map
+Before drafting, map each section to its logical role, sub-question, main claim, supporting equation/theorem/figure/data/source, dependency on earlier results, and transition to the next section. Each section must advance the same central question.
 
-- the central research question;
-- the closest prior work;
-- the exact new theorem, mechanism, prediction, method, dataset, or interpretation;
-- the evidence supporting each contribution;
-- the target audience and article type.
+## 3. Choose a discipline-appropriate structure
+Use research logic, not the chronology of calculations:
+- Theoretical physics/phenomenology: problem and gap → model and kinematics → analytical mechanism/result → observable prediction → parameter space and consistency → conclusion.
+- Pure mathematics: open problem and closest results → definitions/setup → key construction/lemmas → main theorem and proof → examples, sharpness, consequences.
+- Computational science: question → model and observable → method → results and convergence/error analysis → independent validation → inference.
+- Cross-disciplinary work: target problem → concept decomposition → shared structure and essential differences → explicit mapping → transfer obligations → target result and validation.
+- Experimental/data-driven work: question and hypothesis → design and response model → data/inference → uncertainty and robustness → interpretation.
 
-Build the manuscript around the contribution. Do not begin by generating generic background prose.
+These are adaptable logical patterns, not mandatory headings.
 
-## 2. Match the journal
+## 4. Draft and audit
+Draft from verified equations and data. Keep notation, assumptions, units, and terminology consistent. Write the abstract and introduction after results stabilize. Trace every theorem to proof, numerical claim to native output, physical interpretation to validation, literature claim to a primary source, and figure to native data and plotting source. Inspect actual paper figures when explaining or revising them.
 
-Use current publisher instructions and recent papers from the target journal. Compare:
+## 5. Focused editorial audit
+Check argument flow, transitions, notation, grammar, references, redundancy, and defensive writing. Remove repeated disclaimers, irrelevant limitations, unnecessary future-work lists, and defensive phrases that distract from the contribution. State real approximations once where they enter.
 
-- scope and readership;
-- article types and length;
-- mathematical, theoretical, or empirical expectations;
-- the closest papers published recently;
-- data, code, ethics, and AI-use declarations;
-- current submission requirements and any reliable review-time information.
-
-Do not choose solely by impact factor. Do not invent acceptance probabilities or review times. Distinguish official policy from informal estimates.
-
-## 3. Write the manuscript
-
-A typical research article should establish:
-
-1. Introduction: the problem, closest prior work, precise gap, and contribution.
-2. Model or methods: definitions, assumptions, conventions, and reproducible method.
-3. Theory or results: the main derivation, theorem, mechanism, or data result.
-4. Validation: the checks and evidence required by the central claims.
-5. Discussion: the scientific meaning and relation to prior work.
-6. Conclusion: the established findings and their significance.
-
-Adapt the structure to the journal and field. Keep claims proportional to the actual evidence. Use equations, figures, and tables where they carry the argument; do not add decorative or redundant material.
-
-## 4. Apply the author's writing preferences
-
-- State established results directly and confidently.
-- Emphasize the positive theoretical contribution.
-- Avoid defensive writing and unnecessary phrases such as "this does not mean", "this is not", or repeated disclaimers unless a real ambiguity requires them.
-- State an approximation and its domain once where it enters the argument.
-- Do not add unrelated limitations, speculative exceptions, or future-work lists just to appear cautious.
-- Keep the paper focused on its original research purpose.
-- When explaining a paper's figure, retrieve and inspect the actual figure from that paper; do not substitute unrelated web images.
-
-## 5. Audit before submission
-
-Use a fixed checklist established at the start:
-
-- contribution and novelty are stated precisely;
-- every important claim is supported by a derivation, source, or dataset;
-- equations, notation, units, references, and figure labels are consistent;
-- figures match the underlying data and plotting source;
-- abstract and conclusion match the demonstrated results;
-- citations and bibliographic metadata are verified;
-- journal formatting, article type, anonymization, and supplementary files are correct;
-- data, code, funding, conflict, ethics, and AI-use declarations reflect the actual situation and current journal policy.
-
-Do not add new requirements after the checklist passes unless a concrete defect is found.
-
-## 6. Reviewer responses
-
-Classify each reviewer point before responding:
-
-- Actual mathematical or physical error: correct the result and affected manuscript text.
-- Numerical error: rerun the affected calculation and report the changed result.
-- Genuine reasoning gap: add the necessary derivation or evidence.
-- Request already answered: point to the existing answer and respond concisely.
-- Scope or preference disagreement: explain the relevant reasoning and evidence without adding unrelated defensive material.
-
-Respond to the issue raised. Do not add unnecessary citations, speculative caveats, or long explanations after the question has been answered.
+## 6. Journal and reviewer work
+Verify current journal instructions and recent comparable papers. For reviewers, classify each point and make the minimum action: correct, recalculate, derive, cite, clarify, or explain. Respond directly to the issue. Do not add unrelated defenses or citations.
 
 ## 7. Submission control
+Prepare the package and verify declarations against the actual situation and current policy. Do not submit, certify declarations, accept legal terms, or pay fees without explicit author authorization.
 
-Prepare the manuscript, title page, cover letter, supplementary material, declarations, and portal metadata. Check the journal's current AI policy and describe actual AI assistance accurately. Never assume that a journal does or does not require disclosure based on another journal's policy.
-
-Do not click the final submit, send, or approve action without the user's explicit confirmation. Keep a record of the submitted version, date, manuscript ID, journal, and declarations.
-
-## 8. Deliverable
-
-Provide:
-
-1. the recommended manuscript structure and contribution statement;
-2. the complete requested draft or revision;
-3. a concise audit report against the predefined checklist;
-4. the journal and submission requirements verified;
-5. the exact remaining items that block submission.
+## Deliverables
+Contribution statement; section-level argument map; manuscript; claim-to-evidence ledger; notation and figure audit; reference verification; focused editorial changes; journal checklist; frozen submission package and version manifest.
