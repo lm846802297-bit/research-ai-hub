@@ -6,7 +6,7 @@ AI Research OS coordinates research discovery, scientific development, and publi
 
 ## Distribution
 
-- **Codex:** the ten canonical Agent Skills live in `.agents/skills/` and are the repository's standard discovery path.
+- **Codex:** the eleven canonical Agent Skills live in `.agents/skills/` and are the repository's standard discovery path.
 - **ChatGPT web/Work:** the private plugin source lives in `skills/` and exposes four cross-surface workflow skills.
 - These are separate deployment targets. The plugin layer complements the canonical Agent Skills and reuses the separately maintained `high-energy-theory-research` specialist skill for substantial high-energy theory tasks.
 
@@ -17,8 +17,9 @@ AI Research OS coordinates research discovery, scientific development, and publi
 - `research-discovery`: source-grounded literature review, conceptual differentiation, theory comparison, and originality assessment.
 - `scientific-development`: mathematical and physical derivations, theorem development, code, numerical validation, and reproducibility.
 - `publication-workflow`: manuscript architecture, writing, journal matching, submission preparation, and reviewer responses.
+- `particle-physics-statistical-inference`: experiment-facing likelihood construction and calibrated inference for particle-physics predictions.
 
-The installed `high-energy-theory-research` skill remains the specialist workflow for substantial high-energy theory tasks. AI Research OS routes to it rather than duplicating its domain-specific procedures.
+The installed `high-energy-theory-research` skill remains the specialist workflow for substantial high-energy theory tasks. AI Research OS routes to it rather than duplicating its domain-specific procedures. For experiment-facing particle-physics work, `particle-physics-statistical-inference` connects the predicted differential rate to detector response, expected counts, Poisson or extended unbinned likelihoods, nuisance profiling, calibrated likelihood-ratio tests, confidence regions, limits, and expected predictions.
 
 ## Research comparison protocol
 

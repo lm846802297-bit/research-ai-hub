@@ -25,6 +25,7 @@ Consult [protocols/research-os-v1.md](protocols/research-os-v1.md) and select th
 - Theory development: `.agents/skills/theoretical-development/SKILL.md`
 - Proof verification: `.agents/skills/proof-verification/SKILL.md`
 - Scientific computing: `.agents/skills/scientific-computing/SKILL.md`
+- Particle-physics statistical inference: `.agents/skills/particle-physics-statistical-inference/SKILL.md`
 - Physics validation: `.agents/skills/physics-validation/SKILL.md`
 - Academic writing: `.agents/skills/academic-writing/SKILL.md`
 - Journal publication: `.agents/skills/journal-publication/SKILL.md`

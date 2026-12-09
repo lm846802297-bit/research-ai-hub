@@ -8,18 +8,18 @@ Follow the mandatory [RESEARCH_COMPUTE_POLICY.md](RESEARCH_COMPUTE_POLICY.md): o
 
 ## Research OS
 
-This repository contains ten Agent Skills in the standard repository discovery directory [`.agents/skills/`](.agents/skills/). Codex scans this location for project skills. Each skill has a `SKILL.md` with name/description metadata and an optional `agents/openai.yaml` for ChatGPT desktop interface metadata.
+This repository contains eleven Agent Skills in the standard repository discovery directory [`.agents/skills/`](.agents/skills/). Codex scans this location for project skills. Each skill has a `SKILL.md` with name/description metadata and an optional `agents/openai.yaml` for ChatGPT desktop interface metadata.
 
 - [Operating protocol](protocols/research-os-v1.md)
 - [Skill catalog](skills/README.md)
 - [Template library](templates/)
 - [Repository agent instructions](AGENTS.md)
 
-The ten skills cover discovery, literature review, comparison, originality assessment, theory development, proof verification, scientific computing, physical validation, academic writing, and journal publication.
+The eleven skills cover discovery, literature review, comparison, originality assessment, theory development, proof verification, scientific computing, physical validation, particle-physics statistical inference, academic writing, and journal publication.
 
 For ChatGPT web/Work, the private AI Research OS plugin source is maintained under `skills/`; see the [plugin skill catalog](skills/README.md) and [AI Research OS operating protocol](docs/AI_RESEARCH_OS.md). This is a separate cross-surface distribution and does not replace the canonical `.agents/skills/` directory.
 
-The comparison workflow includes structured theory cards, multi-axis relation classification, difference analysis, and transfer authorization. Formal theorem transfer is checked through explicit proof obligations and a transfer certificate.
+The comparison workflow includes structured theory cards, multi-axis relation classification, difference analysis, and transfer authorization. Formal theorem transfer is checked through explicit proof obligations and a transfer certificate. The particle-physics inference workflow connects a Lagrangian and predicted spectrum to detector response, event counts, likelihood construction, profile-likelihood tests, and calibrated parameter regions.
 
 Use only the relevant modules for each task. Project-specific data, source code, native results, and provenance remain in their owning research repositories.
 

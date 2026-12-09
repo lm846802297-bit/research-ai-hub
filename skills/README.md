@@ -13,6 +13,7 @@ The canonical Agent Skills live in [`.agents/skills/`](../.agents/skills/). Code
 | [theoretical-development](../.agents/skills/theoretical-development/SKILL.md) | Constructing models, derivations, theorems, and physical mechanisms |
 | [proof-verification](../.agents/skills/proof-verification/SKILL.md) | Auditing mathematical arguments, theorem transfers, and Lean formalizations |
 | [scientific-computing](../.agents/skills/scientific-computing/SKILL.md) | Executing, validating, and archiving reproducible calculations |
+| [particle-physics-statistical-inference](../.agents/skills/particle-physics-statistical-inference/SKILL.md) | Mapping theory predictions through detector response to likelihood inference and calibrated limits |
 | [physics-validation](../.agents/skills/physics-validation/SKILL.md) | Testing physical consistency and interpretation |
 | [academic-writing](../.agents/skills/academic-writing/SKILL.md) | Drafting and auditing a scholarly manuscript |
 | [journal-publication](../.agents/skills/journal-publication/SKILL.md) | Selecting journals, preparing submissions, and responding to peer review |
@@ -28,7 +29,7 @@ The following four workflow skills are maintained under this directory as source
 | [scientific-development](scientific-development/SKILL.md) | Develop proofs and physical models, run computations, validate results, and preserve provenance. |
 | [publication-workflow](publication-workflow/SKILL.md) | Write manuscripts, select journals, prepare submissions, and answer reviewers. |
 
-The high-energy-theory-research specialist skill remains separately maintained and should be reused for substantial high-energy theory work. See the [AI Research OS operating protocol](../docs/AI_RESEARCH_OS.md).
+The high-energy-theory-research specialist skill remains separately maintained and should be reused for substantial high-energy theory work. The particle-physics statistical-inference specialist is mirrored under `.agents/skills/` and included in the Research OS plugin; route to it when a predicted spectrum must be folded through detector response and compared with event data using likelihood-based inference. See the [AI Research OS operating protocol](../docs/AI_RESEARCH_OS.md).
 
 ## Template library
 
@@ -37,6 +38,7 @@ The high-energy-theory-research specialist skill remains separately maintained a
 - [Theory-transfer certificate](../templates/transfer-certificate.md)
 - [AI comparison run record](../templates/ai-comparison-run.md)
 - [Computation provenance](../templates/computation-provenance.md)
+- [Likelihood analysis](../templates/likelihood-analysis.md)
 - [Originality report](../templates/originality-report.md)
 
 ## General rules
