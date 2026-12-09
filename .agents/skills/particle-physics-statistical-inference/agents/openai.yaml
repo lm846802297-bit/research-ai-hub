@@ -1,0 +1,4 @@
+interface:
+  display_name: "Particle-Physics Statistical Inference"
+  short_description: "From predicted spectra to likelihood limits"
+  default_prompt: "Use the particle-physics statistical-inference workflow to map the predicted spectrum through detector response into a calibrated likelihood, profile-likelihood fit, and confidence region."
