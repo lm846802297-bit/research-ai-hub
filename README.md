@@ -4,6 +4,8 @@ Subscription-first multi-model research orchestration hub.
 
 ## Research execution policy
 
+Shared governance, compute, result archival and generated-figure standards are adopted from the central [high-energy-theory-research](https://github.com/lm846802297-bit/high-energy-theory-research) repository at the exact revision and profiles in [standards-lock.yaml](standards-lock.yaml). Research AI Hub owns cross-disciplinary methods, skill routing, model orchestration and method-specific templates. Central updates require a reviewed lock update. Existing project data and results remain in their owning repositories.
+
 Follow the mandatory [RESEARCH_COMPUTE_POLICY.md](RESEARCH_COMPUTE_POLICY.md): ordinary GPT chat uses ChatGPT Linux for primary scientific calculations; Codex/Work may use the user's Windows local environment or a GPT-managed cloud computer; GitHub is the canonical source/result archive; GitHub Actions is reserved for independent verification and CI.
 
 ## Research OS
