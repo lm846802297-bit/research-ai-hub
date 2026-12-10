@@ -1,0 +1,15 @@
+lock_version: 1
+central_repository: lm846802297-bit/high-energy-theory-research
+standards_release: null
+source_commit: "008349e53aa6d4b31e50c91a8c4d791096ec6e7d"
+adopted_at: "2026-12-10"
+adoption_pr: "https://github.com/lm846802297-bit/research-ai-hub/pull/16"
+adopted_profiles:
+  - core-governance
+  - research-compute
+  - calculation-result-archive
+  - generated-figure-and-report
+local_extensions:
+  - path: docs/AI_RESEARCH_OS.md
+    scope: Research OS methods, skill routing, comparison and transfer procedures.
+deviations: []
