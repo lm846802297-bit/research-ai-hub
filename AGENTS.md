@@ -4,7 +4,7 @@ These instructions are mandatory for agents and contributors.
 
 ## Research execution architecture
 
-Before orchestrating or performing research computations, read [RESEARCH_COMPUTE_POLICY.md](RESEARCH_COMPUTE_POLICY.md).
+Before orchestrating or performing research computations, read [RESEARCH_COMPUTE_POLICY.md](RESEARCH_COMPUTE_POLICY.md) and the central profiles pinned in [standards-lock.yaml](standards-lock.yaml). The central repository owns shared governance, compute and archival standards. This repository owns cross-disciplinary research methods, Skills and local method-specific guidance.
 
 - Select primary compute by the actual execution target: ordinary GPT chat uses ChatGPT Linux; Codex/Work may use the user's Windows local environment or an assigned GPT-managed cloud computer.
 - GitHub is the canonical versioned archive for source, inputs, run manifests, native outputs, plots, checksums, and validation evidence.
